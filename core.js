@@ -8,6 +8,24 @@ export function parseWords(text) {
   });
 }
 
+export const LEVELS = {
+  A2: ["초급", "익숙한 일상에서 짧게 나누는 대화"],
+  B1: ["중급", "여행과 일상의 대부분을 해결하는 대화"],
+  B2: ["중상급", "내 의견과 이유를 자세히 말하는 대화"],
+  C1: ["고급", "업무와 토론에서 쓰는 정확한 표현"],
+  C2: ["최상급", "원어민처럼 미묘한 차이까지 살린 표현"],
+  mix: ["B1~C1 섞기", "수준을 나누기 전에 하던 단어"], // 예전 기록이 있을 때만 보인다
+};
+export function parseLevels(text) {
+  const out = {};
+  for (const l of text.replace(/^\uFEFF/, "").split(/\r?\n/)) {
+    if (!l.trim() || l.startsWith("#")) continue;
+    const i = l.indexOf("|");
+    (out[l.slice(0, i)] ||= []).push(parseWords(l.slice(i + 1))[0]);
+  }
+  return out;
+}
+
 export const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const utc = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
 export const dayNumber = (start, day) => Math.round((utc(day) - utc(start)) / 864e5) + 1;
@@ -32,12 +50,32 @@ export function mergeStates(a, b) {
     if (!assigned[d] || v.ts < assigned[d].ts) assigned[d] = v; // 먼저 정해진 복습 단어를 쓴다
   // 아직 시험을 안 본 기기의 시작일은 의미가 없으므로 시험 기록이 있는 쪽을 우선한다
   const starts = [a, b].filter(s => s.events.length).map(s => s.start);
-  const start = (starts.length ? starts : [a.start, b.start]).sort()[0];
+  const start = starts.length ? starts.sort()[0] : [a.start, b.start].sort()[1];
   return {
     start,
     events: [...events.values()].sort((x, y) => x.ts - y.ts || (x.id < y.id ? -1 : 1)),
     assigned: Object.fromEntries(Object.entries(assigned).sort(([x], [y]) => (x < y ? -1 : 1))),
   };
+}
+
+// 전체 기록: 수준마다 시작일과 시험 기록을 따로 둔다
+export const emptyAll = () => ({ v: 2, levels: {} });
+export function cleanAll(s) {
+  if (s?.v === 2 && s.levels && typeof s.levels === "object") {
+    const levels = {};
+    for (const [k, v] of Object.entries(s.levels)) { const c = cleanState(v); if (c && Object.hasOwn(LEVELS, k)) levels[k] = c; }
+    return { v: 2, levels };
+  }
+  const old = s?.v === undefined ? cleanState(s) : null; // 수준을 나누기 전의 기록
+  return old && { v: 2, levels: old.events.length ? { mix: old } : {} };
+}
+export function mergeAll(a, b) {
+  const levels = {};
+  for (const k of Object.keys(LEVELS)) {
+    const x = a.levels[k], y = b.levels[k];
+    if (x || y) levels[k] = mergeStates(x || y, y || x);
+  }
+  return { v: 2, levels };
 }
 
 function seeded(seed) { // 날짜마다 같은 순서가 나오는 난수

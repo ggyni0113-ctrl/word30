@@ -1,0 +1,752 @@
+# 수준|단어|발음|품사|뜻|예문|예문 해석   (수준마다 위에서부터 30개씩 하루치. 단어는 각 수준의 끝에만 추가)
+# 등급 확인: CEFR-J Vocabulary Profile 1.5 (Tono Laboratory, TUFS), Octanove Vocabulary Profile C1/C2 1.0 (CC BY-SA 4.0)
+A2|steal|stiːl|동사|훔치다, 도둑질하다|Someone stole my bike.|누가 제 자전거를 훔쳐 갔어요.
+A2|polite|pəˈlaɪt|형용사|예의 바른, 공손한|The staff were very polite.|직원들이 아주 공손했어요.
+A2|apartment|əˈpɑːrtmənt|명사|아파트|My apartment is on the fifth floor.|제 아파트는 5층이에요.
+A2|annoying|əˈnɔɪɪŋ|형용사|짜증스러운, 성가신|That noise is really annoying.|저 소리 정말 짜증 나요.
+A2|achieve|əˈtʃiːv|동사|달성하다, 성취하다|She achieved her goal.|그녀는 목표를 이뤘어요.
+A2|audience|ˈɔːdiəns|명사|청중, 관중, 시청자|The audience loved the show.|관객들이 그 공연을 아주 좋아했어요.
+A2|mood|muːd|명사|기분, 분위기|I'm not in the mood today.|오늘은 그럴 기분이 아니에요.
+A2|especially|ɪˈspeʃəli|부사|특히|I love fruit, especially mangoes.|저는 과일, 특히 망고를 좋아해요.
+A2|effort|ˈefərt|명사|노력, 수고|It takes time and effort.|시간과 노력이 필요해요.
+A2|dizzy|ˈdɪzi|형용사|어지러운|I feel a little dizzy.|조금 어지러워요.
+A2|temperature|ˈtemprətʃər|명사|온도, 기온, 체온|What's the temperature today?|오늘 기온이 몇 도예요?
+A2|behavior|bɪˈheɪvjər|명사|행동, 처신|I can't stand his behavior.|그의 행동을 참을 수 없어요.
+A2|bill|bɪl|명사|1. 고지서, 청구서 2. 계산서 3. 지폐|Could we have the bill, please?|계산서 좀 주시겠어요?
+A2|realize|ˈriːəlaɪz|동사|1. 깨닫다, 알아차리다 2. 실현하다|I didn't realize it was so late.|이렇게 늦은 줄 몰랐어요.
+A2|advantage|ədˈvæntɪdʒ|명사|유리한 점, 장점|What's the advantage of this plan?|이 요금제의 장점이 뭐예요?
+A2|suitable|ˈsuːtəbl|형용사|적합한, 적절한|Is this suitable for children?|이거 아이들에게 적합한가요?
+A2|suggest|səˈdʒest|동사|1. 제안하다 2. 암시하다|I suggest taking the subway.|지하철을 타는 게 좋겠어요.
+A2|relax|rɪˈlæks|동사|휴식을 취하다, 긴장을 풀다|Just relax and enjoy.|편하게 쉬면서 즐기세요.
+A2|familiar|fəˈmɪliər|형용사|익숙한, 친숙한|Your face looks familiar.|얼굴이 낯익으시네요.
+A2|basically|ˈbeɪsɪkli|부사|기본적으로, 근본적으로|Basically, it's the same thing.|기본적으로 같은 거예요.
+A2|grateful|ˈɡreɪtfl|형용사|고마워하는, 감사하는|I'm grateful for your support.|지지해 주셔서 감사해요.
+A2|journey|ˈdʒɜːrni|명사|(특히 멀리 가는) 여행, 여정|Have a safe journey.|안전한 여행 되세요.
+A2|nervous|ˈnɜːrvəs|형용사|불안해하는, 긴장한|I'm nervous about the interview.|면접 때문에 긴장돼요.
+A2|abroad|əˈbrɔːd|부사|해외에, 해외로|Have you ever lived abroad?|해외에서 살아 본 적 있어요?
+A2|stranger|ˈstreɪndʒər|명사|1. 낯선 사람 2. (어떤 곳에) 처음 온 사람|Don't talk to strangers.|낯선 사람과 이야기하지 마세요.
+A2|delay|dɪˈleɪ|명사|지연, 지체|Sorry for the delay.|늦어져서 죄송합니다.
+A2|prefer|prɪˈfɜːr|동사|(다른 것보다) ~을 더 좋아하다, 선호하다|I prefer coffee to tea.|저는 차보다 커피가 더 좋아요.
+A2|offer|ˈɔːfər|동사|제의하다, 제공하다|They offered me the job.|그들이 저에게 그 일자리를 제의했어요.
+A2|mistake|mɪˈsteɪk|명사|실수, 잘못|Everyone makes mistakes.|누구나 실수를 해요.
+A2|manage|ˈmænɪdʒ|동사|1. 간신히 해내다 2. 관리하다, 운영하다|I managed to finish on time.|간신히 제시간에 끝냈어요.
+A2|enough|ɪˈnʌf|부사|(필요한 만큼) 충분히|Is it warm enough for you?|충분히 따뜻하세요?
+A2|advice|ədˈvaɪs|명사|조언, 충고|Can you give me some advice?|조언 좀 해 주시겠어요?
+A2|crowded|ˈkraʊdɪd|형용사|붐비는, 복잡한|The train was crowded this morning.|오늘 아침 기차가 붐볐어요.
+A2|gradually|ˈɡrædʒuəli|부사|서서히, 점차|It's gradually getting warmer.|날씨가 서서히 따뜻해지고 있어요.
+A2|ahead|əˈhed|부사|앞으로, 앞에; 미리|Go straight ahead.|앞으로 쭉 가세요.
+A2|decide|dɪˈsaɪd|동사|결정하다, 결심하다|I can't decide what to wear.|뭘 입을지 결정을 못 하겠어요.
+A2|disappointed|ˌdɪsəˈpɔɪntɪd|형용사|실망한, 낙담한|I was disappointed with the food.|음식에 실망했어요.
+A2|avoid|əˈvɔɪd|동사|피하다, 모면하다|I left early to avoid traffic.|차 막히는 걸 피하려고 일찍 나왔어요.
+A2|experience|ɪkˈspɪriəns|명사|경험, 경력|Do you have any experience?|경력이 있으세요?
+A2|clearly|ˈklɪrli|부사|또렷하게, 분명히|Please speak clearly.|또렷하게 말씀해 주세요.
+A2|purpose|ˈpɜːrpəs|명사|목적, 용도, 의도|I didn't do it on purpose.|일부러 그런 게 아니에요.
+A2|fee|fiː|명사|수수료, 요금|Is there an entrance fee?|입장료가 있나요?
+A2|asleep|əˈsliːp|형용사|잠이 든, 자고 있는|The baby is asleep.|아기가 자고 있어요.
+A2|adjust|əˈdʒʌst|동사|1. 조정하다, 조절하다 2. 적응하다|Can you adjust the temperature?|온도 좀 조절해 주시겠어요?
+A2|popular|ˈpɑːpjələr|형용사|인기 있는, 대중적인|This is our most popular dish.|이게 저희 집에서 가장 인기 있는 요리예요.
+A2|fault|fɔːlt|명사|1. 잘못, 책임 2. 결점|It's not your fault.|당신 잘못이 아니에요.
+A2|stomach|ˈstʌmək|명사|위, 복부, 배|My stomach hurts.|배가 아파요.
+A2|automatically|ˌɔːtəˈmætɪkli|부사|자동적으로, 무의식적으로|The lights turn off automatically.|불은 자동으로 꺼져요.
+A2|apparently|əˈpærəntli|부사|듣자[보아] 하니|Apparently, they broke up.|듣자 하니 그들이 헤어졌대요.
+A2|belong|bɪˈlɔːŋ|동사|1. (~에) 속하다, ~의 것이다 2. 제자리에 있다|Does this bag belong to you?|이 가방 당신 거예요?
+A2|probably|ˈprɑːbəbli|부사|아마|I'll probably stay home tonight.|오늘 밤엔 아마 집에 있을 거예요.
+A2|average|ˈævərɪdʒ|형용사|평균의, 보통의|The average price is ten dollars.|평균 가격은 10달러예요.
+A2|pour|pɔːr|동사|1. 붓다, 따르다 2. (비가) 마구 쏟아지다|It's pouring outside.|밖에 비가 쏟아지고 있어요.
+A2|prepare|prɪˈper|동사|준비하다|I'm preparing dinner.|저녁을 준비하고 있어요.
+A2|create|kriˈeɪt|동사|창조하다, 만들어 내다|You need to create an account.|계정을 만드셔야 해요.
+A2|anxious|ˈæŋkʃəs|형용사|불안해하는, 염려하는|I feel anxious before flights.|비행기를 타기 전에는 불안해요.
+A2|organize|ˈɔːrɡənaɪz|동사|1. 준비하다, 조직하다 2. 정리하다|She organized the party.|그녀가 파티를 준비했어요.
+A2|hurry|ˈhɜːri|동사|서두르다, 급히 하다|We need to hurry.|서둘러야 해요.
+A2|instead|ɪnˈsted|부사|대신에|I'll have tea instead.|대신 차로 할게요.
+A2|furniture|ˈfɜːrnɪtʃər|명사|가구|We bought some new furniture.|새 가구를 좀 샀어요.
+A2|blame|bleɪm|동사|~을 탓하다, ~의 책임으로 보다|Don't blame yourself.|자책하지 마세요.
+A2|dentist|ˈdentɪst|명사|치과 의사|I hate going to the dentist.|저는 치과 가는 게 싫어요.
+A2|gather|ˈɡæðər|동사|모이다, 모으다|We gather every Christmas.|우리는 크리스마스마다 모여요.
+A2|apologize|əˈpɑːlədʒaɪz|동사|사과하다|I apologize for being late.|늦어서 사과드립니다.
+A2|quality|ˈkwɑːləti|명사|질, 품질|The quality is excellent.|품질이 훌륭해요.
+A2|lend|lend|동사|빌려주다|Could you lend me a pen?|펜 좀 빌려주시겠어요?
+A2|receipt|rɪˈsiːt|명사|영수증|Could I get a receipt, please?|영수증 좀 주시겠어요?
+A2|anniversary|ˌænɪˈvɜːrsəri|명사|기념일|Today is our wedding anniversary.|오늘은 우리 결혼기념일이에요.
+A2|actually|ˈæktʃuəli|부사|1. 실제로, 정말로 2. 사실은|Actually, I've never been there.|사실 거기 가 본 적이 없어요.
+A2|attitude|ˈætɪtuːd|명사|태도, 자세, 사고방식|I like your positive attitude.|당신의 긍정적인 태도가 좋아요.
+A2|however|haʊˈevər|부사|하지만, 그러나|It's small; however, it's cozy.|작아요. 하지만 아늑해요.
+A2|follow|ˈfɑːloʊ|동사|1. 따라가다 2. (충고·지시 등을) 따르다|Please follow me.|저를 따라오세요.
+A2|customer|ˈkʌstəmər|명사|손님, 고객|He's a regular customer.|그는 단골손님이에요.
+A2|perhaps|pərˈhæps|부사|아마, 어쩌면|Perhaps we should wait.|어쩌면 기다리는 게 좋겠어요.
+A2|explain|ɪkˈspleɪn|동사|설명하다|Let me explain.|제가 설명할게요.
+A2|impatient|ɪmˈpeɪʃnt|형용사|짜증난, 조급한|Don't be so impatient.|너무 조급해하지 마세요.
+A2|include|ɪnˈkluːd|동사|포함하다|Does the price include breakfast?|가격에 아침 식사가 포함되나요?
+A2|quit|kwɪt|동사|그만두다|He quit smoking last year.|그는 작년에 담배를 끊었어요.
+A2|safe|seɪf|형용사|안전한|Is it safe to walk here at night?|밤에 여기 걸어 다녀도 안전해요?
+A2|accept|əkˈsept|동사|받아들이다, 수락하다|Do you accept credit cards?|신용카드 받으시나요?
+A2|disagree|ˌdɪsəˈɡriː|동사|동의하지 않다, 의견이 다르다|I'm sorry, but I disagree.|죄송하지만 저는 생각이 달라요.
+A2|cause|kɔːz|동사|~을 야기하다, 초래하다|What caused the problem?|무엇 때문에 문제가 생겼나요?
+A2|ancient|ˈeɪnʃənt|형용사|고대의, 아주 오래된|We visited an ancient temple.|우리는 아주 오래된 절을 방문했어요.
+A2|replace|rɪˈpleɪs|동사|1. 대신하다, 대체하다 2. 교체하다|I need to replace the battery.|배터리를 교체해야 해요.
+A2|emergency|ɪˈmɜːrdʒənsi|명사|비상(사태), 응급 상황|Call me in an emergency.|비상시에는 저한테 전화하세요.
+A2|education|ˌedʒuˈkeɪʃn|명사|교육|Education is important to us.|우리에게 교육은 중요해요.
+A2|invite|ɪnˈvaɪt|동사|초대하다, 청하다|Thank you for inviting me.|초대해 주셔서 감사해요.
+A2|concentrate|ˈkɑːnsntreɪt|동사|집중하다, 전념하다|I can't concentrate with the TV on.|TV가 켜져 있으면 집중이 안 돼요.
+A2|elevator|ˈelɪveɪtər|명사|엘리베이터, 승강기|Where's the elevator?|엘리베이터가 어디예요?
+A2|exactly|ɪɡˈzæktli|부사|정확히, 꼭|That's exactly what I need.|그게 바로 제가 필요한 거예요.
+A2|continue|kənˈtɪnjuː|동사|계속하다, 계속되다|Please continue.|계속하세요.
+A2|pretend|prɪˈtend|동사|~인 척하다, ~인 것처럼 굴다|He pretended to be asleep.|그는 자는 척했어요.
+A2|marry|ˈmæri|동사|(~와) 결혼하다|She married her best friend.|그녀는 가장 친한 친구와 결혼했어요.
+A2|opposite|ˈɑːpəzət|형용사|1. 다른 편의, 맞은편의 2. 정반대의|We're going in the opposite direction.|우리는 반대 방향으로 가고 있어요.
+A2|brave|breɪv|형용사|용감한|That was very brave of you.|정말 용감하셨어요.
+A2|trust|trʌst|동사|신뢰하다, 믿다|You can trust me.|저를 믿으셔도 돼요.
+A2|encourage|ɪnˈkɜːrɪdʒ|동사|격려하다, 용기를 북돋우다|My parents always encouraged me.|부모님은 늘 저를 격려해 주셨어요.
+A2|schedule|ˈskedʒuːl|명사|일정, 스케줄|Let me check my schedule.|제 일정 좀 확인해 볼게요.
+A2|admit|ədˈmɪt|동사|인정하다, 시인하다|I admit I was wrong.|제가 틀렸다는 걸 인정해요.
+A2|rent|rent|동사|(돈을 내고) 빌리다, 세내다|We rented a car for two days.|우리는 이틀 동안 차를 빌렸어요.
+A2|climb|klaɪm|동사|오르다, 올라가다|We climbed the mountain on Sunday.|우리는 일요일에 산에 올랐어요.
+A2|hardly|ˈhɑːrdli|부사|거의 ~ 아니다[없다]|I could hardly sleep last night.|어젯밤에 거의 못 잤어요.
+A2|serve|sɜːrv|동사|(음식을) 제공하다, 차려 주다|What time do you serve breakfast?|아침 식사는 몇 시에 나오나요?
+A2|complain|kəmˈpleɪn|동사|불평하다, 항의하다|He always complains about his job.|그는 늘 직장에 대해 불평해요.
+A2|budget|ˈbʌdʒɪt|명사|예산, (지출 예상) 비용|What's your budget?|예산이 어떻게 되세요?
+A2|compare|kəmˈper|동사|비교하다|Compare the prices before you buy.|사기 전에 가격을 비교해 보세요.
+A2|receive|rɪˈsiːv|동사|받다|Did you receive my message?|제 메시지 받으셨어요?
+A2|fancy|ˈfænsi|형용사|고급의, 화려한|We went to a fancy restaurant.|우리는 고급 식당에 갔어요.
+A2|argue|ˈɑːrɡjuː|동사|1. 언쟁을 하다, 다투다 2. 주장하다|Let's not argue about money.|돈 문제로 다투지 말아요.
+A2|lose|luːz|동사|1. 잃어버리다 2. (경기에서) 지다|I lost my phone.|휴대폰을 잃어버렸어요.
+A2|impress|ɪmˈpres|동사|깊은 인상을 주다, 감명을 주다|He's trying to impress you.|그는 당신에게 잘 보이려고 해요.
+A2|earn|ɜːrn|동사|1. (돈을) 벌다 2. (자격이 되어) 얻다|He earns a good salary.|그는 월급을 많이 받아요.
+A2|choice|tʃɔɪs|명사|선택(권)|You made a good choice.|좋은 선택을 하셨어요.
+A2|confident|ˈkɑːnfɪdənt|형용사|자신감 있는, 확신하는|You look confident today.|오늘 자신감 있어 보이네요.
+A2|repair|rɪˈper|동사|수리하다, 보수하다|Can you repair this watch?|이 시계 수리할 수 있나요?
+A2|bother|ˈbɑːðər|동사|1. 귀찮게 하다, 성가시게 하다 2. 신경 쓰다|Sorry to bother you.|귀찮게 해서 죄송해요.
+A2|discover|dɪˈskʌvər|동사|발견하다, 알아내다|I discovered a nice cafe nearby.|근처에서 괜찮은 카페를 발견했어요.
+A2|order|ˈɔːrdər|동사|1. 주문하다 2. 명령하다|Are you ready to order?|주문하시겠어요?
+A2|remind|rɪˈmaɪnd|동사|상기시키다, 다시 한번 알려 주다|Please remind me to call her.|그녀에게 전화하라고 나한테 알려 줘요.
+A2|favor|ˈfeɪvər|명사|호의, 부탁|Can you do me a favor?|부탁 하나만 들어줄래요?
+A2|return|rɪˈtɜːrn|동사|1. 돌아오다, 돌아가다 2. 돌려주다, 반납하다|I need to return this book.|이 책을 반납해야 해요.
+A2|direction|dəˈrekʃn|명사|1. 방향 2. (pl.) 길 안내, 지시|You're going in the wrong direction.|반대 방향으로 가고 계세요.
+A2|pack|pæk|동사|(짐을) 싸다, 꾸리다|I haven't packed yet.|아직 짐을 안 쌌어요.
+A2|flight|flaɪt|명사|항공편, 비행|My flight was canceled.|제 항공편이 취소됐어요.
+A2|appointment|əˈpɔɪntmənt|명사|1. (특히 업무·진료 관련) 약속, 예약 2. 임명, 지명|I have a dentist appointment at three.|3시에 치과 예약이 있어요.
+A2|provide|prəˈvaɪd|동사|제공하다, 주다|The hotel provides towels.|호텔에서 수건을 제공해요.
+A2|opinion|əˈpɪnjən|명사|의견, 견해|What's your opinion on this?|이것에 대한 의견이 어떠세요?
+A2|nowadays|ˈnaʊədeɪz|부사|요즘에는|Nowadays, everyone has a smartphone.|요즘에는 누구나 스마트폰이 있어요.
+A2|appreciate|əˈpriːʃieɪt|동사|1. 고마워하다 2. 진가를 알아보다|I really appreciate your help.|도와주셔서 정말 감사해요.
+A2|comfortable|ˈkʌmftəbl|형용사|편안한, 쾌적한|These shoes are so comfortable.|이 신발 정말 편해요.
+A2|traffic|ˈtræfɪk|명사|차량들, 교통(량)|The traffic is terrible today.|오늘 차가 너무 막혀요.
+A2|fairly|ˈferli|부사|1. 상당히, 꽤 2. 공정하게|The test was fairly easy.|시험은 꽤 쉬웠어요.
+A2|regret|rɪˈɡret|동사|후회하다, 유감스럽게 생각하다|I regret saying that.|그 말 한 걸 후회해요.
+A2|dangerous|ˈdeɪndʒərəs|형용사|위험한|It's dangerous to walk there at night.|밤에 거기를 걷는 건 위험해요.
+A2|necessary|ˈnesəseri|형용사|필요한|Is it really necessary?|그게 정말 필요한가요?
+A2|opportunity|ˌɑːpərˈtuːnəti|명사|기회|This is a great opportunity.|이건 아주 좋은 기회예요.
+A2|convenient|kənˈviːniənt|형용사|편리한, 간편한|Is ten o'clock convenient for you?|10시가 편하세요?
+A2|exercise|ˈeksərsaɪz|명사|1. 운동 2. 연습 (문제)|I need to get more exercise.|운동을 더 해야 해요.
+A2|confuse|kənˈfjuːz|동사|혼란스럽게 하다, 혼동하다|These instructions confuse me.|이 설명서는 헷갈려요.
+A2|consider|kənˈsɪdər|동사|1. 고려하다, 숙고하다 2. ~로 여기다|I'm considering moving.|이사를 고려하고 있어요.
+A2|helpful|ˈhelpfl|형용사|도움이 되는, 기꺼이 돕는|Thanks, that's very helpful.|고마워요, 큰 도움이 돼요.
+A2|fail|feɪl|동사|1. 실패하다 2. (시험에) 떨어지다|He failed his driving test.|그는 운전면허 시험에 떨어졌어요.
+A2|allow|əˈlaʊ|동사|허락하다, 허용하다|Are pets allowed here?|여기 반려동물이 허용되나요?
+A2|improve|ɪmˈpruːv|동사|개선하다, 향상시키다|I want to improve my English.|영어 실력을 늘리고 싶어요.
+A2|depend|dɪˈpend|동사|1. 의존하다, 의지하다 2. ~에 달려 있다|It depends on the weather.|날씨에 달려 있어요.
+A2|recently|ˈriːsntli|부사|최근에|I recently changed jobs.|최근에 직장을 옮겼어요.
+A2|fortunately|ˈfɔːrtʃənətli|부사|다행스럽게도, 운 좋게도|Fortunately, no one was hurt.|다행히 아무도 안 다쳤어요.
+A2|enter|ˈentər|동사|1. 들어가다 2. 입력하다|Please enter your password.|비밀번호를 입력해 주세요.
+A2|expect|ɪkˈspekt|동사|예상하다, 기대하다|I didn't expect to see you here.|여기서 만날 줄은 몰랐어요.
+A2|worry|ˈwɜːri|동사|걱정하다, 걱정하게 하다|Don't worry about it.|그건 걱정하지 마세요.
+B1|reasonable|ˈriːznəbl|형용사|1. 타당한, 합리적인 2. (가격이) 적정한|The price is reasonable.|가격이 적정하네요.
+B1|turn down|tɜːrn daʊn|구동사|1. ~을 거절하다 2. (소리·온도 등을) 낮추다|She turned down the offer.|그녀는 그 제의를 거절했어요.
+B1|paralyze|ˈpærəlaɪz|동사|마비시키다|The snow paralyzed the whole city.|눈 때문에 도시 전체가 마비됐어요.
+B1|patient|ˈpeɪʃnt|형용사|참을성 있는, 인내심 있는|Please be patient.|조금만 참고 기다려 주세요.
+B1|height|haɪt|명사|1. 높이, 키 2. 고도|I'm afraid of heights.|저는 높은 곳이 무서워요.
+B1|talkative|ˈtɔːkətɪv|형용사|말하기를 좋아하는, 수다스러운|You're not very talkative today.|오늘은 별로 말이 없으시네요.
+B1|income|ˈɪnkʌm|명사|소득, 수입|I spend half my income on rent.|수입의 절반을 집세로 써요.
+B1|efficient|ɪˈfɪʃnt|형용사|효율적인, 유능한|This method is more efficient.|이 방법이 더 효율적이에요.
+B1|frustrated|ˈfrʌstreɪtɪd|형용사|좌절감을 느끼는, 답답해하는|I'm frustrated with my phone.|내 휴대폰 때문에 답답해요.
+B1|messy|ˈmesi|형용사|지저분한, 엉망인|My room is really messy.|제 방은 정말 지저분해요.
+B1|pharmacy|ˈfɑːrməsi|명사|약국|Is there a pharmacy around here?|이 근처에 약국이 있나요?
+B1|behave|bɪˈheɪv|동사|행동하다, 처신하다|He behaved like a child.|그는 어린애처럼 행동했어요.
+B1|approve|əˈpruːv|동사|1. 찬성하다 2. 승인하다|My boss approved my vacation.|상사가 내 휴가를 승인했어요.
+B1|career|kəˈrɪr|명사|직업, 직장 생활, 경력|She has a career in teaching.|그녀는 교직에 몸담고 있어요.
+B1|accomplish|əˈkɑːmplɪʃ|동사|완수하다, 성취하다|I accomplished a lot today.|오늘 많은 일을 해냈어요.
+B1|put off|pʊt ɔːf|구동사|(시간·날짜를) 미루다, 연기하다|Stop putting off your homework.|숙제 좀 그만 미뤄요.
+B1|drop off|drɑːp ɔːf|구동사|1. ~을 내려[갖다] 주다 2. 깜빡 잠이 들다|Can you drop me off here?|여기서 내려 주실래요?
+B1|bitter|ˈbɪtər|형용사|1. (맛이) 쓴 2. 쓰라린, 비통한|This coffee is too bitter.|이 커피는 너무 써요.
+B1|available|əˈveɪləbl|형용사|1. 구할[이용할] 수 있는 2. (사람이) 시간이 있는|Are you available this Friday?|이번 주 금요일에 시간 되세요?
+B1|cheerful|ˈtʃɪrfl|형용사|발랄한, 쾌활한|She's always cheerful.|그녀는 늘 쾌활해요.
+B1|absolutely|ˈæbsəluːtli|부사|1. 전적으로, 틀림없이 2. (동의하여) 그럼, 물론이지|You're absolutely right.|당신 말이 전적으로 맞아요.
+B1|forgive|fərˈɡɪv|동사|용서하다|Please forgive me.|용서해 주세요.
+B1|deadline|ˈdedlaɪn|명사|기한, 마감 일자|The deadline is tomorrow.|마감이 내일이에요.
+B1|department|dɪˈpɑːrtmənt|명사|(조직의 한) 부서, 학과|Which department do you work in?|어느 부서에서 일하세요?
+B1|exhausted|ɪɡˈzɔːstɪd|형용사|기진맥진한, 탈진한|I'm exhausted after that meeting.|그 회의를 하고 나니 녹초가 됐어요.
+B1|equipment|ɪˈkwɪpmənt|명사|장비, 용품|You can rent the equipment here.|장비는 여기서 빌릴 수 있어요.
+B1|ashamed|əˈʃeɪmd|형용사|부끄러운, 수치스러운|I'm ashamed of what I said.|내가 한 말이 부끄러워요.
+B1|guide|ɡaɪd|동사|안내하다, 인도하다|He guided us through the old town.|그가 구시가지를 안내해 줬어요.
+B1|currently|ˈkɜːrəntli|부사|현재, 지금|I'm currently looking for a job.|저는 현재 일자리를 찾고 있어요.
+B1|give up|ɡɪv ʌp|구동사|포기하다, 그만두다|Don't give up so easily.|그렇게 쉽게 포기하지 마세요.
+B1|obviously|ˈɑːbviəsli|부사|분명히, 명백히|He was obviously upset.|그는 분명히 화가 나 있었어요.
+B1|lately|ˈleɪtli|부사|최근에, 얼마 전에|I haven't seen her lately.|요즘 그녀를 못 봤어요.
+B1|break down|breɪk daʊn|구동사|1. 고장 나다 2. (감정을 못 이기고) 허물어지다|My car broke down on the way.|오는 길에 차가 고장 났어요.
+B1|announce|əˈnaʊns|동사|발표하다, 알리다|They announced their engagement.|그들은 약혼을 발표했어요.
+B1|curious|ˈkjʊriəs|형용사|궁금한, 호기심이 많은|I'm curious about your job.|당신이 하는 일이 궁금해요.
+B1|hope|hoʊp|동사|바라다, 희망하다|I hope you feel better soon.|빨리 나으시길 바라요.
+B1|fix|fɪks|동사|1. 수리하다, 바로잡다 2. 고정시키다|Can you fix my computer?|제 컴퓨터 고쳐 주실 수 있어요?
+B1|gain|ɡeɪn|동사|1. 얻다, 획득하다 2. (체중·속도 등이) 늘다|I gained weight over the holidays.|연휴 동안 살이 쪘어요.
+B1|get over|ɡet ˈoʊvər|구동사|(병·충격 등을) 극복하다, 회복하다|It took me months to get over it.|그걸 극복하는 데 몇 달이 걸렸어요.
+B1|figure out|ˈfɪɡjər aʊt|구동사|~을 알아내다, 이해하다|I can't figure out this app.|이 앱을 어떻게 쓰는지 모르겠어요.
+B1|promise|ˈprɑːmɪs|동사|약속하다|I promise I won't tell anyone.|아무한테도 말하지 않겠다고 약속해요.
+B1|attend|əˈtend|동사|참석하다, (~에) 다니다|I can't attend the meeting.|저는 회의에 참석할 수 없어요.
+B1|inform|ɪnˈfɔːrm|동사|알리다, 통지하다|Please inform us of any changes.|변경 사항이 있으면 알려 주세요.
+B1|wither|ˈwɪðər|동사|시들다, 말라 죽다|My plants withered while I was away.|집을 비운 사이 화분이 시들었어요.
+B1|stubborn|ˈstʌbərn|형용사|완고한, 고집 센|My father is very stubborn.|우리 아버지는 아주 고집이 세세요.
+B1|show up|ʃoʊ ʌp|구동사|(예정된 곳에) 나타나다|He didn't show up for dinner.|그는 저녁 식사에 나타나지 않았어요.
+B1|casual|ˈkæʒuəl|형용사|1. 격식을 차리지 않는, 평상시의 2. 무심한|The dress code is casual.|복장은 편하게 입으시면 돼요.
+B1|injury|ˈɪndʒəri|명사|부상|He's recovering from an injury.|그는 부상에서 회복 중이에요.
+B1|arrange|əˈreɪndʒ|동사|1. 마련하다, 주선하다 2. 정리하다, 배열하다|I'll arrange a meeting for Monday.|월요일로 회의를 잡을게요.
+B1|intend|ɪnˈtend|동사|의도하다, ~하려고 생각하다|I didn't intend to hurt you.|당신에게 상처 줄 의도는 없었어요.
+B1|attract|əˈtrækt|동사|끌어들이다, 마음을 끌다|The festival attracts many tourists.|그 축제는 많은 관광객을 끌어모아요.
+B1|recommend|ˌrekəˈmend|동사|추천하다, 권하다|What do you recommend here?|여기서는 뭘 추천하세요?
+B1|congratulate|kənˈɡrætʃuleɪt|동사|축하하다|I called to congratulate her.|그녀를 축하해 주려고 전화했어요.
+B1|incredible|ɪnˈkredəbl|형용사|1. 믿을 수 없는 2. 놀랄 만큼 훌륭한|The view was incredible.|경치가 정말 굉장했어요.
+B1|insurance|ɪnˈʃʊrəns|명사|보험|Do you have travel insurance?|여행자 보험이 있으세요?
+B1|disease|dɪˈziːz|명사|질병, 질환|He has heart disease.|그는 심장병이 있어요.
+B1|shout|ʃaʊt|동사|외치다, 소리치다|You don't need to shout.|소리칠 필요 없어요.
+B1|catch up|kætʃ ʌp|구동사|1. 따라잡다 2. 밀린 이야기를 나누다|Let's catch up over coffee.|커피 마시면서 밀린 얘기 해요.
+B1|get along|ɡet əˈlɔːŋ|구동사|(~와) 잘 지내다|I get along with my boss.|저는 상사와 잘 지내요.
+B1|reduce|rɪˈduːs|동사|줄이다, 낮추다|I'm trying to reduce stress.|스트레스를 줄이려고 해요.
+B1|frequently|ˈfriːkwəntli|부사|자주, 흔히|I frequently travel for work.|저는 출장을 자주 가요.
+B1|participate|pɑːrˈtɪsɪpeɪt|동사|참가하다, 참여하다|Everyone can participate.|누구나 참가할 수 있어요.
+B1|baggage|ˈbæɡɪdʒ|명사|(여행용) 짐, 수하물|Where is the baggage claim?|수하물 찾는 곳이 어디예요?
+B1|ignore|ɪɡˈnɔːr|동사|무시하다, 못 본 척하다|Just ignore him.|그냥 그를 무시해요.
+B1|turn out|tɜːrn aʊt|구동사|~인 것으로 드러나다, (일이) 되어 가다|It turned out to be a mistake.|그건 실수였던 것으로 드러났어요.
+B1|embarrassed|ɪmˈbærəst|형용사|당황스러운, 창피한|I was so embarrassed.|정말 창피했어요.
+B1|barely|ˈberli|부사|간신히, 가까스로|I barely made it on time.|간신히 제시간에 도착했어요.
+B1|ambitious|æmˈbɪʃəs|형용사|야심 있는, 의욕적인|She's young and ambitious.|그녀는 젊고 야심이 있어요.
+B1|allergic|əˈlɜːrdʒɪk|형용사|알레르기가 있는|I'm allergic to peanuts.|저는 땅콩 알레르기가 있어요.
+B1|ordinary|ˈɔːrdneri|형용사|보통의, 평범한|It was just an ordinary day.|그냥 평범한 날이었어요.
+B1|entire|ɪnˈtaɪər|형용사|전체의, 온|I slept the entire day.|하루 종일 잤어요.
+B1|convince|kənˈvɪns|동사|납득시키다, 확신시키다|You don't have to convince me.|나를 납득시킬 필요는 없어요.
+B1|reservation|ˌrezərˈveɪʃn|명사|예약|I have a reservation under Kim.|김으로 예약했어요.
+B1|hesitate|ˈhezɪteɪt|동사|망설이다, 주저하다|Don't hesitate to ask me.|망설이지 말고 물어보세요.
+B1|completely|kəmˈpliːtli|부사|완전히, 전적으로|I completely forgot about it.|완전히 잊고 있었어요.
+B1|rescue|ˈreskjuː|동사|구하다, 구조하다|They rescued a dog from the river.|그들이 강에서 개를 구조했어요.
+B1|accurate|ˈækjərət|형용사|정확한, 정밀한|Is this information accurate?|이 정보가 정확한가요?
+B1|abundant|əˈbʌndənt|형용사|풍부한, 많은|Seafood is abundant here.|여기는 해산물이 풍부해요.
+B1|assume|əˈsuːm|동사|(사실일 것으로) 추정하다, 가정하다|I assumed you knew.|당신이 아는 줄 알았어요.
+B1|waste|weɪst|동사|낭비하다|Don't waste your money.|돈 낭비하지 마세요.
+B1|hire|ˈhaɪər|동사|1. 고용하다 2. (단기간) 빌리다|We need to hire more people.|사람을 더 뽑아야 해요.
+B1|cough|kɔːf|동사|기침하다|I've been coughing all night.|밤새 기침을 했어요.
+B1|destination|ˌdestɪˈneɪʃn|명사|목적지, 행선지|What's your final destination?|최종 목적지가 어디세요?
+B1|exchange|ɪksˈtʃeɪndʒ|동사|교환하다, 환전하다|I'd like to exchange this shirt.|이 셔츠를 교환하고 싶어요.
+B1|damage|ˈdæmɪdʒ|명사|손상, 피해|Is there any damage to the car?|차에 손상된 데가 있나요?
+B1|end up|end ʌp|구동사|결국 ~하게 되다|We ended up staying home.|우리는 결국 집에 있게 됐어요.
+B1|illness|ˈɪlnəs|명사|병, 아픔|She's recovering from a long illness.|그녀는 오랜 병에서 회복 중이에요.
+B1|surprise|sərˈpraɪz|동사|놀라게 하다|I wanted to surprise you.|당신을 놀라게 해 주고 싶었어요.
+B1|honest|ˈɑːnɪst|형용사|정직한, 솔직한|To be honest, I don't like it.|솔직히 말해서 마음에 안 들어요.
+B1|definitely|ˈdefɪnətli|부사|분명히, 틀림없이|I'll definitely be there.|꼭 갈게요.
+B1|reply|rɪˈplaɪ|동사|대답하다, 답장을 보내다|He never replied to my text.|그는 제 문자에 답장하지 않았어요.
+B1|package|ˈpækɪdʒ|명사|소포, 꾸러미; 포장물|A package arrived for you.|당신에게 소포가 왔어요.
+B1|look forward to|lʊk ˈfɔːrwərd tə|구동사|~을 고대하다, 기대하다|I look forward to meeting you.|만나 뵙기를 고대합니다.
+B1|awkward|ˈɔːkwərd|형용사|어색한, 곤란한|There was an awkward silence.|어색한 침묵이 흘렀어요.
+B1|mere|mɪr|형용사|겨우 ~의, 단지 ~만의|It costs a mere five dollars.|겨우 5달러밖에 안 해요.
+B1|notice|ˈnoʊtɪs|동사|알아채다, 의식하다|Did you notice his new haircut?|그가 머리 새로 자른 거 알아챘어요?
+B1|calm down|kɑːm daʊn|구동사|진정하다, ~을 진정시키다|Calm down and tell me what happened.|진정하고 무슨 일인지 말해 봐요.
+B1|prescription|prɪˈskrɪpʃn|명사|처방전, 처방된 약|You need a prescription for this.|이건 처방전이 필요해요.
+B1|benefit|ˈbenɪfɪt|명사|혜택, 이득|What are the benefits of joining?|가입하면 어떤 혜택이 있나요?
+B1|respect|rɪˈspekt|동사|존경하다, 존중하다|I respect your decision.|당신의 결정을 존중해요.
+B1|run out of|rʌn ˈaʊt əv|구동사|~을 다 써버리다, ~이 바닥나다|We ran out of milk.|우유가 다 떨어졌어요.
+B1|point out|pɔɪnt aʊt|구동사|~을 지적하다, 가리키다|Thanks for pointing out the error.|오류를 지적해 주셔서 고마워요.
+B1|eventually|ɪˈventʃuəli|부사|결국, 마침내|We eventually found the hotel.|우리는 결국 호텔을 찾았어요.
+B1|mention|ˈmenʃn|동사|말하다, 언급하다|She mentioned your name.|그녀가 당신 이름을 언급했어요.
+B1|handle|ˈhændl|동사|다루다, 처리하다|I can handle it myself.|제가 직접 처리할 수 있어요.
+B1|wrap|ræp|동사|싸다, 포장하다|Could you wrap it as a gift?|선물용으로 포장해 주시겠어요?
+B1|ingredient|ɪnˈɡriːdiənt|명사|(특히 요리의) 재료, 성분|What are the ingredients?|재료가 뭐예요?
+B1|narrow|ˈnæroʊ|형용사|좁은|The street is too narrow.|길이 너무 좁아요.
+B1|rely|rɪˈlaɪ|동사|의지하다, 신뢰하다|You can rely on me.|저를 믿으셔도 돼요.
+B1|fluent|ˈfluːənt|형용사|(외국어 실력이) 유창한|She's fluent in Spanish.|그녀는 스페인어가 유창해요.
+B1|sign|saɪn|동사|서명하다|Please sign here.|여기에 서명해 주세요.
+B1|jealous|ˈdʒeləs|형용사|질투하는, 시샘하는|I'm so jealous of your trip.|당신이 여행 가는 게 정말 부러워요.
+B1|deserve|dɪˈzɜːrv|동사|~을 받을 만하다, ~을 (당)해야 마땅하다|You deserve a break.|당신은 좀 쉴 자격이 있어요.
+B1|let down|let daʊn|구동사|~을 실망시키다, ~의 기대를 저버리다|I won't let you down.|실망시키지 않을게요.
+B1|suddenly|ˈsʌdənli|부사|갑자기|It suddenly started raining.|갑자기 비가 오기 시작했어요.
+B1|protect|prəˈtekt|동사|보호하다, 지키다|Sunscreen protects your skin.|자외선 차단제는 피부를 보호해 줘요.
+B1|interrupt|ˌɪntəˈrʌpt|동사|(말·행동을) 방해하다, 중단시키다|Sorry to interrupt you.|말씀 중에 죄송해요.
+B1|charge|tʃɑːrdʒ|동사|1. (요금을) 청구하다 2. 충전하다|I need to charge my phone.|휴대폰을 충전해야 해요.
+B1|recognize|ˈrekəɡnaɪz|동사|알아보다, 인식하다|I didn't recognize you.|당신을 못 알아봤어요.
+B1|overcome|ˌoʊvərˈkʌm|동사|극복하다|She overcame her fear of flying.|그녀는 비행 공포증을 극복했어요.
+B1|relationship|rɪˈleɪʃnʃɪp|명사|관계|They have a good relationship.|그들은 관계가 좋아요.
+B1|decision|dɪˈsɪʒn|명사|결정, 판단|It was a tough decision.|어려운 결정이었어요.
+B1|taste|teɪst|동사|맛이 ~하다, 맛보다|This soup tastes great.|이 수프 정말 맛있어요.
+B1|instruction|ɪnˈstrʌkʃn|명사|설명, 지시|Follow the instructions on the box.|상자에 적힌 설명을 따르세요.
+B1|bump into|bʌmp ˈɪntə|구동사|1. ~와 우연히 마주치다 2. ~에 부딪히다|I bumped into an old friend.|옛 친구와 우연히 마주쳤어요.
+B1|hang out|hæŋ aʊt|구동사|(~와) 어울려 시간을 보내다|Let's hang out this weekend.|이번 주말에 같이 놀아요.
+B1|involve|ɪnˈvɑːlv|동사|1. 수반하다, 포함하다 2. 관련시키다|The job involves a lot of travel.|그 일은 출장이 많아요.
+B1|confirm|kənˈfɜːrm|동사|확인하다, 확정하다|I'd like to confirm my booking.|예약을 확인하고 싶어요.
+B1|hopefully|ˈhoʊpfəli|부사|바라건대|Hopefully, it won't rain.|비가 안 오면 좋겠네요.
+B1|serious|ˈsɪriəs|형용사|1. 심각한 2. 진지한|Are you serious?|진심이에요?
+B1|rarely|ˈrerli|부사|드물게, 좀처럼 ~하지 않는|I rarely eat breakfast.|저는 아침을 거의 안 먹어요.
+B1|careless|ˈkerləs|형용사|부주의한, 조심성 없는|It was a careless mistake.|그건 부주의한 실수였어요.
+B1|courage|ˈkɜːrɪdʒ|명사|용기|It takes courage to say no.|거절하는 데는 용기가 필요해요.
+B1|proud|praʊd|형용사|자랑스러운, 자부심이 강한|I'm so proud of you.|당신이 정말 자랑스러워요.
+B1|persuade|pərˈsweɪd|동사|설득하다|I persuaded him to come.|그를 오라고 설득했어요.
+B1|nearby|ˌnɪrˈbaɪ|부사|인근에, 가까운 곳에|Is there a bank nearby?|근처에 은행이 있나요?
+B1|refund|ˈriːfʌnd|명사|환불(금)|I'd like a refund, please.|환불받고 싶어요.
+B1|loud|laʊd|형용사|(소리가) 큰, 시끄러운|The music is too loud.|음악 소리가 너무 커요.
+B1|translate|trænzˈleɪt|동사|번역하다, 통역하다|Could you translate this for me?|이것 좀 번역해 주시겠어요?
+B1|lift|lɪft|동사|들어 올리다|Can you help me lift this box?|이 상자 드는 것 좀 도와줄래요?
+B1|passport|ˈpæspɔːrt|명사|여권|May I see your passport?|여권 좀 보여 주시겠어요?
+B1|cancel|ˈkænsl|동사|취소하다|I need to cancel my reservation.|예약을 취소해야 해요.
+B1|escape|ɪˈskeɪp|동사|달아나다, 벗어나다|I need to escape the city.|도시를 좀 벗어나야겠어요.
+B1|otherwise|ˈʌðərwaɪz|부사|그렇지 않으면|Hurry up, otherwise we'll be late.|서둘러요, 안 그러면 늦어요.
+B1|immediately|ɪˈmiːdiətli|부사|즉시, 즉각|Please call me back immediately.|즉시 다시 전화해 주세요.
+B1|neighborhood|ˈneɪbərhʊd|명사|근처, 이웃, 동네|This is a quiet neighborhood.|여기는 조용한 동네예요.
+B1|insist|ɪnˈsɪst|동사|고집하다, (강력히) 주장하다|He insisted on paying.|그는 자기가 내겠다고 고집했어요.
+B1|afford|əˈfɔːrd|동사|(금전적·시간적으로) ~할 여유가 되다|I can't afford a new car right now.|지금은 새 차를 살 여유가 없어요.
+B1|hold on|hoʊld ɑːn|구동사|1. 기다리다 2. 견뎌 내다|Hold on, I'll be right back.|잠깐만요, 금방 올게요.
+B1|deliver|dɪˈlɪvər|동사|배달하다|Can you deliver it by Friday?|금요일까지 배달해 주실 수 있나요?
+B2|salary|ˈsæləri|명사|급여, 월급|The salary is negotiable.|급여는 협의할 수 있어요.
+B2|arrogant|ˈærəɡənt|형용사|오만한, 거만한|He comes across as arrogant.|그는 거만해 보여요.
+B2|community|kəˈmjuːnəti|명사|지역 사회, 공동체|Our community is very active.|우리 지역 사회는 아주 활발해요.
+B2|cope|koʊp|동사|대처하다, 대응하다|How do you cope with stress?|스트레스에 어떻게 대처하세요?
+B2|enhance|ɪnˈhæns|동사|(가치·질 등을) 높이다, 향상시키다|A little salt enhances the flavor.|소금을 조금 넣으면 맛이 더 살아나요.
+B2|fulfill|fʊlˈfɪl|동사|이행하다, 달성하다|He fulfilled his promise.|그는 약속을 지켰어요.
+B2|literally|ˈlɪtərəli|부사|문자 그대로, 정말로|I literally ran all the way here.|말 그대로 여기까지 내내 뛰어왔어요.
+B2|desperately|ˈdespərətli|부사|필사적으로, 절실하게|I desperately need a vacation.|휴가가 절실히 필요해요.
+B2|environment|ɪnˈvaɪrənmənt|명사|환경|It's a good work environment.|근무 환경이 좋아요.
+B2|casually|ˈkæʒuəli|부사|무심코, 격식 없이|He casually mentioned he was moving.|그는 이사 간다고 무심코 말했어요.
+B2|sort out|sɔːrt aʊt|구동사|1. (문제 등을) 해결하다 2. 정리하다|We need to sort out this problem.|이 문제를 해결해야 해요.
+B2|sensitive|ˈsensətɪv|형용사|1. 세심한 2. 예민한, 민감한|I have sensitive skin.|제 피부는 민감해요.
+B2|persist|pərˈsɪst|동사|1. (끈질기게) 계속하다 2. 지속되다|See a doctor if the pain persists.|통증이 지속되면 병원에 가 보세요.
+B2|thrilled|θrɪld|형용사|(너무 좋아서) 아주 신이 난, 황홀해하는|I'm thrilled with the results.|결과에 정말 신이 나요.
+B2|subtle|ˈsʌtl|형용사|미묘한, 감지하기 힘든|There's a subtle difference in taste.|맛에 미묘한 차이가 있어요.
+B2|suspicious|səˈspɪʃəs|형용사|의심스러운, 수상쩍은|I got a suspicious email today.|오늘 수상한 이메일을 받았어요.
+B2|donate|ˈdoʊneɪt|동사|기부하다, 기증하다|I donated my old clothes.|헌 옷을 기부했어요.
+B2|cozy|ˈkoʊzi|형용사|아늑한, 편안한|What a cozy cafe!|정말 아늑한 카페네요!
+B2|anticipate|ænˈtɪsɪpeɪt|동사|예상하다, 내다보다|We don't anticipate any problems.|아무 문제도 없을 것으로 예상해요.
+B2|mortgage|ˈmɔːrɡɪdʒ|명사|(담보) 대출, 주택 융자(금)|We're still paying off our mortgage.|우리는 아직 주택 대출을 갚고 있어요.
+B2|paperwork|ˈpeɪpərwɜːrk|명사|서류 작업|I spent all day doing paperwork.|하루 종일 서류 작업을 했어요.
+B2|cut down on|kʌt ˈdaʊn ɑːn|구동사|~을 줄이다|I'm cutting down on coffee.|커피를 줄이고 있어요.
+B2|pointless|ˈpɔɪntləs|형용사|무의미한, 할 가치가 없는|It's pointless to argue with him.|그와 다투는 건 무의미해요.
+B2|nuisance|ˈnuːsns|명사|성가신 것[사람], 골칫거리|The mosquitoes are a real nuisance.|모기가 정말 골칫거리예요.
+B2|thoroughly|ˈθɜːroʊli|부사|대단히, 철저히|I thoroughly enjoyed the concert.|콘서트를 정말 즐겁게 봤어요.
+B2|somewhat|ˈsʌmwʌt|부사|어느 정도, 약간|I was somewhat surprised.|저는 약간 놀랐어요.
+B2|get away with|ɡet əˈweɪ wɪð|구동사|(나쁜 짓을 하고도) 벌을 모면하다, 그냥 넘어가다|You won't get away with this.|이 일을 그냥 넘어가지는 못할 거예요.
+B2|sincere|sɪnˈsɪr|형용사|진실된, 진심 어린|Please accept my sincere apology.|저의 진심 어린 사과를 받아 주세요.
+B2|live up to|lɪv ˈʌp tə|구동사|(기대 등에) 부응하다, 미치다|The movie lived up to the hype.|그 영화는 소문만큼 좋았어요.
+B2|utter|ˈʌtər|동사|(말을) 하다, (소리를) 내다|She didn't utter a word all evening.|그녀는 저녁 내내 한마디도 하지 않았어요.
+B2|preoccupy|priˈɑːkjupaɪ|동사|(생각·걱정이) 뇌리를 사로잡다|Money worries preoccupied him.|돈 걱정이 그의 머릿속을 떠나지 않았어요.
+B2|sympathize|ˈsɪmpəθaɪz|동사|동정하다, 공감하다|I sympathize with your situation.|당신의 상황에 공감해요.
+B2|reinforce|ˌriːɪnˈfɔːrs|동사|강화하다, 보강하다|This only reinforces my opinion.|이건 제 생각을 더 굳혀 줄 뿐이에요.
+B2|genuine|ˈdʒenjuɪn|형용사|진짜의, 진실한|Is this genuine leather?|이거 진짜 가죽이에요?
+B2|urge|ɜːrdʒ|동사|충고하다, 강력히 권고하다|I urge you to see a doctor.|꼭 병원에 가 보시길 권해요.
+B2|hesitation|ˌhezɪˈteɪʃn|명사|망설임, 주저|She agreed without hesitation.|그녀는 망설임 없이 동의했어요.
+B2|punctual|ˈpʌŋktʃuəl|형용사|시간을 지키는, 시간을 엄수하는|Please be punctual.|시간을 지켜 주세요.
+B2|seldom|ˈseldəm|부사|좀처럼 ~ 않는|He seldom calls me.|그는 좀처럼 나한테 전화하지 않아요.
+B2|familiarize|fəˈmɪliəraɪz|동사|익숙하게 하다|Familiarize yourself with the menu first.|먼저 메뉴를 익혀 두세요.
+B2|undoubtedly|ʌnˈdaʊtɪdli|부사|의심할 여지 없이, 확실히|It was undoubtedly the best meal of the trip.|의심할 여지 없이 여행 중 최고의 식사였어요.
+B2|leftover|ˈleftoʊvər|명사|(식사 후에) 남은 음식|We had leftovers for lunch.|점심으로 남은 음식을 먹었어요.
+B2|yell|jel|동사|소리치다, 고함치다|You don't have to yell at me.|저한테 소리 지를 필요는 없잖아요.
+B2|whisper|ˈwɪspər|동사|속삭이다, 소곤거리다|Why are you whispering?|왜 속삭이는 거예요?
+B2|thoughtful|ˈθɔːtfl|형용사|1. 배려심 있는, 친절한 2. 생각에 잠긴|How thoughtful of you!|정말 배려심이 깊으시네요!
+B2|clumsy|ˈklʌmzi|형용사|어설픈, 서투른|I'm so clumsy. I dropped it again.|제가 참 덤벙대요. 또 떨어뜨렸네요.
+B2|specify|ˈspesɪfaɪ|동사|(구체적으로) 명시하다|Please specify the size and color.|크기와 색상을 명시해 주세요.
+B2|offend|əˈfend|동사|기분 상하게 하다, 불쾌하게 하다|I didn't mean to offend you.|기분 상하게 하려던 건 아니었어요.
+B2|distract|dɪˈstrækt|동사|(주의를) 딴 데로 돌리다, 산만하게 하다|My phone keeps distracting me.|휴대폰 때문에 자꾸 집중이 흐트러져요.
+B2|tackle|ˈtækl|동사|(힘든 문제와) 씨름하다, (일에) 착수하다|Let's tackle the hardest part first.|제일 어려운 부분부터 해결합시다.
+B2|outcome|ˈaʊtkʌm|명사|결과|We're all waiting for the outcome.|우리 모두 결과를 기다리고 있어요.
+B2|sneak|sniːk|동사|살금살금 가다, 몰래 하다|He sneaked out of the meeting.|그는 회의에서 몰래 빠져나갔어요.
+B2|keen|kiːn|형용사|간절히 ~하고 싶은, 열심인|I'm keen to learn more.|더 배우고 싶은 마음이 간절해요.
+B2|fall apart|fɔːl əˈpɑːrt|구동사|부서지다, (관계 등이) 무너지다|My old shoes are falling apart.|제 헌 신발이 다 떨어져 가요.
+B2|innovation|ˌɪnəˈveɪʃn|명사|혁신, 획기적인 것|Innovation is key in this industry.|이 업계에서는 혁신이 핵심이에요.
+B2|laundry|ˈlɔːndri|명사|세탁물, 세탁(일)|I do the laundry on Sundays.|저는 일요일마다 빨래를 해요.
+B2|come up with|kʌm ˈʌp wɪð|구동사|(해답 등을) 찾아내다, 생각해 내다|She came up with a great idea.|그녀가 좋은 생각을 해냈어요.
+B2|distraction|dɪˈstrækʃn|명사|집중을 방해하는 것|I need to work without distractions.|방해받지 않고 일해야 해요.
+B2|friendly|ˈfrendli|형용사|친절한, 우호적인|The locals are friendly.|현지인들이 친절해요.
+B2|resign|rɪˈzaɪn|동사|사직하다, 사임하다|She resigned from her job last week.|그녀는 지난주에 회사를 사직했어요.
+B2|yawn|jɔːn|동사|하품하다|I couldn't stop yawning.|하품이 멈추지 않았어요.
+B2|skip|skɪp|동사|(일을) 거르다, 건너뛰다|I skipped lunch today.|오늘 점심을 걸렀어요.
+B2|contradiction|ˌkɑːntrəˈdɪkʃn|명사|모순, 반박|His story is full of contradictions.|그의 이야기는 모순투성이예요.
+B2|ambiguous|æmˈbɪɡjuəs|형용사|애매모호한, 여러 가지로 해석되는|His answer was ambiguous.|그의 대답은 애매모호했어요.
+B2|deficit|ˈdefɪsɪt|명사|적자, 부족액|The company is running a deficit.|그 회사는 적자를 보고 있어요.
+B2|circumstance|ˈsɜːrkəmstæns|명사|(어떤 일을 둘러싼) 환경, 상황, 정황|Under the circumstances, we had no choice.|그런 상황에서는 선택의 여지가 없었어요.
+B2|errand|ˈerənd|명사|심부름, (간단한) 볼일|I have to run some errands.|볼일을 좀 보러 가야 해요.
+B2|catastrophic|ˌkætəˈstrɑːfɪk|형용사|파멸의, 비극적인, 대재앙의|The flood was catastrophic.|그 홍수는 대재앙이었어요.
+B2|exploit|ɪkˈsplɔɪt|동사|1. 착취하다 2. (부당하게) 이용하다|Some companies exploit their workers.|일부 회사는 직원들을 착취해요.
+B2|strictly|ˈstrɪktli|부사|엄격히, 엄밀히|Smoking is strictly prohibited here.|이곳은 흡연이 엄격히 금지되어 있어요.
+B2|commute|kəˈmjuːt|동사|통근하다|I commute by bus every day.|저는 매일 버스로 통근해요.
+B2|modest|ˈmɑːdɪst|형용사|1. 보통의, 그다지 대단하지 않은 2. 겸손한|You're too modest.|너무 겸손하시네요.
+B2|think over|θɪŋk ˈoʊvər|구동사|(결정 전에) ~을 심사숙고하다|Give me a day to think it over.|잘 생각해 보게 하루만 주세요.
+B2|tease|tiːz|동사|놀리다, 장난하다|I'm just teasing you.|그냥 놀리는 거예요.
+B2|coincidence|koʊˈɪnsɪdəns|명사|우연의 일치|What a coincidence!|이런 우연이 다 있네요!
+B2|obligation|ˌɑːblɪˈɡeɪʃn|명사|의무|You're under no obligation to buy.|꼭 사셔야 할 의무는 없어요.
+B2|stereotype|ˈsteriətaɪp|명사|고정 관념, 정형화된 이미지|That's just a stereotype.|그건 고정 관념일 뿐이에요.
+B2|inherit|ɪnˈherɪt|동사|상속받다, 물려받다|She inherited the house from her aunt.|그녀는 이모에게서 그 집을 물려받았어요.
+B2|put up with|pʊt ˈʌp wɪð|구동사|~을 참고 견디다|I can't put up with the noise.|그 소음을 참을 수가 없어요.
+B2|hover|ˈhʌvər|동사|1. (공중을) 맴돌다 2. 주위를 서성이다|Please stop hovering over me.|제 옆에서 그만 맴도세요.
+B2|competent|ˈkɑːmpɪtənt|형용사|능숙한, 능력 있는|She's a very competent manager.|그녀는 아주 능력 있는 관리자예요.
+B2|hilarious|hɪˈleriəs|형용사|아주 우스운, 배꼽 빠지게 웃긴|That video was hilarious.|그 영상 정말 웃겼어요.
+B2|keep up with|kiːp ˈʌp wɪð|구동사|(뒤처지지 않고) ~을 따라가다, 뒤지지 않다|I can't keep up with the news.|뉴스를 다 따라갈 수가 없어요.
+B2|crucial|ˈkruːʃl|형용사|중대한, 결정적인|Timing is crucial.|타이밍이 결정적으로 중요해요.
+B2|evaluate|ɪˈvæljueɪt|동사|평가하다|We evaluate our staff once a year.|우리는 1년에 한 번 직원을 평가해요.
+B2|decorate|ˈdekəreɪt|동사|장식하다, 꾸미다|We decorated the Christmas tree.|크리스마스트리를 장식했어요.
+B2|deliberately|dɪˈlɪbərətli|부사|고의로, 의도적으로|He deliberately ignored me.|그는 일부러 저를 무시했어요.
+B2|adorn|əˈdɔːrn|동사|꾸미다, 장식하다|Old photos adorn the walls.|오래된 사진들이 벽을 장식하고 있어요.
+B2|clarify|ˈklærəfaɪ|동사|명확하게 하다, 분명히 말하다|Could you clarify what you mean?|무슨 뜻인지 분명히 말씀해 주시겠어요?
+B2|reconsider|ˌriːkənˈsɪdər|동사|재고하다, 다시 생각하다|Please reconsider our offer.|저희 제안을 다시 생각해 주세요.
+B2|abolish|əˈbɑːlɪʃ|동사|(제도·법률 등을) 폐지하다|They should abolish that rule.|그 규칙은 폐지해야 해요.
+B2|exceed|ɪkˈsiːd|동사|넘다, 초과하다|The cost exceeded our budget.|비용이 우리 예산을 초과했어요.
+B2|interpret|ɪnˈtɜːrprət|동사|1. 해석하다 2. 통역하다|I'm not sure how to interpret his message.|그의 메시지를 어떻게 해석해야 할지 모르겠어요.
+B2|compulsory|kəmˈpʌlsəri|형용사|강제적인, 의무적인, 필수의|Is attendance compulsory?|출석이 필수인가요?
+B2|make up for|meɪk ˈʌp fər|구동사|~을 만회하다, 벌충하다|Let me make up for being late.|늦은 것을 만회하게 해 주세요.
+B2|consistent|kənˈsɪstənt|형용사|한결같은, 일관된|You need to be consistent with exercise.|운동은 꾸준히 해야 해요.
+B2|furious|ˈfjʊriəs|형용사|몹시 화가 난, 격노한|My boss was furious with me.|상사가 저한테 몹시 화가 났어요.
+B2|temptation|tempˈteɪʃn|명사|유혹|I couldn't resist the temptation.|유혹을 이길 수가 없었어요.
+B2|gloomy|ˈɡluːmi|형용사|우울한, 음울한|Why do you look so gloomy?|왜 그렇게 우울해 보여요?
+B2|interfere|ˌɪntərˈfɪr|동사|간섭하다, 참견하다|I don't want to interfere in your life.|당신 인생에 간섭하고 싶지 않아요.
+B2|ultimately|ˈʌltɪmətli|부사|궁극적으로, 결국|Ultimately, it's your decision.|궁극적으로는 당신이 결정할 일이에요.
+B2|wrap up|ræp ʌp|구동사|(회의 등을) 마무리 짓다|Let's wrap up the meeting.|회의를 마무리합시다.
+B2|absurd|əbˈsɜːrd|형용사|우스꽝스러운, 터무니없는|That's an absurd idea.|그건 터무니없는 생각이에요.
+B2|postpone|poʊˈspoʊn|동사|연기하다, 미루다|Can we postpone the meeting?|회의를 미룰 수 있을까요?
+B2|adverse|ədˈvɜːrs|형용사|부정적인, 불리한|Are there any adverse effects?|부작용이 있나요?
+B2|back out|bæk aʊt|구동사|(하기로 한 일에서) 빠지다, 발을 빼다|You can't back out now.|이제 와서 발을 뺄 수는 없어요.
+B2|incentive|ɪnˈsentɪv|명사|(행동을 장려하는) 장려책, 우대책|They offer incentives to new customers.|그들은 신규 고객에게 혜택을 제공해요.
+B2|perspective|pərˈspektɪv|명사|관점, 시각|Try to see it from my perspective.|제 관점에서 한번 봐 주세요.
+B2|relieved|rɪˈliːvd|형용사|안도하는, 다행으로 여기는|I'm relieved to hear that.|그 말을 들으니 안심이 돼요.
+B2|expectation|ˌekspekˈteɪʃn|명사|기대, 예상|The hotel didn't meet my expectations.|그 호텔은 제 기대에 못 미쳤어요.
+B2|assumption|əˈsʌmpʃn|명사|추정, 가정|Don't make assumptions about people.|사람들을 넘겨짚지 마세요.
+B2|flexible|ˈfleksəbl|형용사|1. 융통성 있는 2. 잘 구부러지는, 유연한|My working hours are flexible.|제 근무 시간은 유동적이에요.
+B2|demanding|dɪˈmændɪŋ|형용사|1. (일이) 힘든 2. 요구가 많은|My job is quite demanding.|제 일은 꽤 힘들어요.
+B2|tolerate|ˈtɑːləreɪt|동사|용인하다, 참다|I won't tolerate that kind of behavior.|그런 행동은 용납하지 않겠어요.
+B2|irresponsible|ˌɪrɪˈspɑːnsəbl|형용사|무책임한|It was irresponsible of you to leave.|그렇게 떠난 건 무책임했어요.
+B2|collapse|kəˈlæps|동사|1. 붕괴하다, 무너지다 2. (과로 등으로) 쓰러지다|I collapsed on the sofa after work.|퇴근하고 소파에 쓰러졌어요.
+B2|priority|praɪˈɔːrəti|명사|우선 사항, 우선순위|My family is my top priority.|가족이 제게는 최우선이에요.
+B2|redundant|rɪˈdʌndənt|형용사|1. 불필요한, 중복되는 2. (일자리에서) 정리 해고된|That sentence is redundant.|그 문장은 중복돼요.
+B2|justify|ˈdʒʌstɪfaɪ|동사|정당화하다, 옳음을 보여 주다|You don't have to justify your decision.|당신 결정을 정당화할 필요는 없어요.
+B2|pessimistic|ˌpesɪˈmɪstɪk|형용사|비관적인, 비관하는|Don't be so pessimistic.|너무 비관적으로 생각하지 마세요.
+B2|determined|dɪˈtɜːrmɪnd|형용사|단단히 결심한, 단호한|I'm determined to pass the test.|시험에 꼭 합격하기로 결심했어요.
+B2|compromise|ˈkɑːmprəmaɪz|동사|타협하다, 절충하다|We both had to compromise.|우리 둘 다 타협해야 했어요.
+B2|worsen|ˈwɜːrsn|동사|악화되다, 악화시키다|The weather is expected to worsen.|날씨가 더 나빠질 것으로 예상돼요.
+B2|conceal|kənˈsiːl|동사|감추다, 숨기다|He couldn't conceal his disappointment.|그는 실망감을 감추지 못했어요.
+B2|look into|lʊk ˈɪntə|구동사|~을 조사하다, 알아보다|I'll look into it right away.|바로 알아보겠습니다.
+B2|withdraw|wɪðˈdrɔː|동사|1. (돈을) 인출하다 2. 철회하다, 물러나다|I need to withdraw some cash.|현금을 좀 인출해야 해요.
+B2|suspect|səˈspekt|동사|의심하다, (~일 것이라고) 생각하다|I suspect he already knows.|그가 이미 알고 있는 것 같아요.
+B2|recollection|ˌrekəˈlekʃn|명사|기억(력), 회상|I have no recollection of that night.|그날 밤은 전혀 기억이 안 나요.
+B2|setback|ˈsetbæk|명사|차질, 좌절|We've had a few setbacks.|몇 가지 차질이 있었어요.
+B2|exotic|ɪɡˈzɑːtɪk|형용사|이국적인|I love trying exotic food.|저는 이국적인 음식 먹어 보는 걸 좋아해요.
+B2|chore|tʃɔːr|명사|(정기적으로 하는) 일, 허드렛일|I do my chores on Saturday.|저는 토요일에 집안일을 해요.
+B2|criticism|ˈkrɪtɪsɪzəm|명사|비판, 비난|I don't take criticism well.|저는 비판을 잘 받아들이지 못해요.
+B2|excessive|ɪkˈsesɪv|형용사|지나친, 과도한|The noise was excessive.|소음이 지나쳤어요.
+B2|colleague|ˈkɑːliːɡ|명사|(직장) 동료|I had lunch with a colleague.|동료와 점심을 먹었어요.
+B2|dilemma|dɪˈlemə|명사|딜레마, 진퇴양난|I'm facing a real dilemma.|정말 진퇴양난에 빠졌어요.
+B2|optimistic|ˌɑːptɪˈmɪstɪk|형용사|낙관적인, 낙관하는|I'm optimistic about the future.|저는 미래를 낙관하고 있어요.
+B2|overlook|ˌoʊvərˈlʊk|동사|1. 간과하다, 못 보고 넘어가다 2. (건물 등이) 내려다보다|I must have overlooked your email.|당신 이메일을 못 보고 넘어간 것 같아요.
+B2|mature|məˈtʃʊr|형용사|어른스러운, 성숙한|She's mature for her age.|그녀는 나이에 비해 성숙해요.
+B2|considerably|kənˈsɪdərəbli|부사|많이, 상당히|It's considerably cheaper online.|온라인이 상당히 더 싸요.
+B2|consensus|kənˈsensəs|명사|의견 일치, 합의|We couldn't reach a consensus.|우리는 합의에 이르지 못했어요.
+B2|complexity|kəmˈpleksəti|명사|복잡성, 복잡함|I underestimated the complexity of the job.|그 일의 복잡함을 과소평가했어요.
+B2|stimulate|ˈstɪmjuleɪt|동사|자극하다, 활발하게 하다|Music can stimulate the brain.|음악은 뇌를 자극할 수 있어요.
+B2|bring up|brɪŋ ʌp|구동사|1. (화제를) 꺼내다 2. ~을 기르다, 양육하다|Don't bring up that topic.|그 얘기는 꺼내지 마세요.
+B2|cheat|tʃiːt|동사|1. 속이다 2. 부정행위를 하다 3. 바람피우다|He cheated on the test.|그는 시험에서 부정행위를 했어요.
+B2|ecstatic|ɪkˈstætɪk|형용사|황홀해하는, 열광하는|She was ecstatic about the news.|그녀는 그 소식에 뛸 듯이 기뻐했어요.
+B2|hospitality|ˌhɑːspɪˈtæləti|명사|환대, 후한 대접|Thank you for your hospitality.|환대해 주셔서 감사합니다.
+B2|precisely|prɪˈsaɪsli|부사|바로, 정확하게|The train leaves at precisely nine.|기차는 정확히 9시에 떠나요.
+B2|stand out|stænd aʊt|구동사|눈에 띄다, 두드러지다|Her red coat really stands out.|그녀의 빨간 코트는 정말 눈에 띄어요.
+B2|go through|ɡoʊ θruː|구동사|1. ~을 겪다 2. ~을 살펴보다|She's going through a hard time.|그녀는 힘든 시기를 겪고 있어요.
+B2|imply|ɪmˈplaɪ|동사|암시하다, 넌지시 나타내다|Are you implying that I'm lying?|내가 거짓말한다는 뜻이에요?
+B2|frankly|ˈfræŋkli|부사|솔직히 (말하면)|Frankly, I don't care.|솔직히 말하면 상관없어요.
+C1|turmoil|ˈtɜːrmɔɪl|명사|혼란, 소란|Her life was in turmoil.|그녀의 삶은 혼란스러웠어요.
+C1|conscientious|ˌkɑːnʃiˈenʃəs|형용사|양심적인, 성실한|He's a conscientious student.|그는 성실한 학생이에요.
+C1|daydream|ˈdeɪdriːm|동사|공상에 잠기다|I was daydreaming in class.|수업 시간에 공상에 잠겨 있었어요.
+C1|haggle|ˈhæɡl|동사|(물건값을 두고) 흥정하다, 실랑이를 벌이다|You can haggle at the market.|시장에서는 흥정할 수 있어요.
+C1|scrutinize|ˈskruːtənaɪz|동사|세심히 살피다, 면밀히 조사하다|She scrutinized the contract.|그녀는 계약서를 꼼꼼히 살펴봤어요.
+C1|likelihood|ˈlaɪklihʊd|명사|(어떤 일이 있을) 가능성, 공산|There's little likelihood of rain.|비가 올 가능성은 거의 없어요.
+C1|refreshing|rɪˈfreʃɪŋ|형용사|1. 신선한, 참신한 2. 상쾌하게 하는|A cold shower is so refreshing.|찬물 샤워는 정말 상쾌해요.
+C1|misplace|ˌmɪsˈpleɪs|동사|(제자리에 두지 않아) 찾지 못하다, 잘못 두다|I misplaced my glasses.|안경을 어디 뒀는지 모르겠어요.
+C1|profound|prəˈfaʊnd|형용사|(영향 등이) 엄청난, 심오한|The book had a profound effect on me.|그 책은 저에게 엄청난 영향을 줬어요.
+C1|coverage|ˈkʌvərɪdʒ|명사|1. 보도, 방송 2. (보험의) 보장 범위|Does your insurance offer full coverage?|당신 보험은 전부 보장되나요?
+C1|intuition|ˌɪntuˈɪʃn|명사|직관력, 직감|Trust your intuition.|당신의 직감을 믿으세요.
+C1|wary|ˈweri|형용사|경계하는, 조심하는|Be wary of strangers online.|온라인에서 모르는 사람을 경계하세요.
+C1|precision|prɪˈsɪʒn|명사|정확(성), 정밀(성)|This work requires precision.|이 작업은 정밀함이 필요해요.
+C1|immensely|ɪˈmensli|부사|엄청나게, 대단히|I enjoyed the trip immensely.|그 여행은 엄청나게 즐거웠어요.
+C1|collaborate|kəˈlæbəreɪt|동사|협력하다, 공동으로 작업하다|We collaborated on this project.|우리는 이 프로젝트에서 협력했어요.
+C1|rotate|ˈroʊteɪt|동사|1. 회전하다 2. 교대로 하다|We rotate the cleaning duties.|우리는 청소를 교대로 해요.
+C1|sedentary|ˈsednteri|형용사|주로 앉아서 하는, 몸을 많이 움직이지 않는|I have a sedentary job.|저는 주로 앉아서 하는 일을 해요.
+C1|ethical|ˈeθɪkl|형용사|윤리적인, 도덕적으로 옳은|Is it ethical to do that?|그렇게 하는 게 윤리적인가요?
+C1|itinerary|aɪˈtɪnəreri|명사|여행 일정표|Could you send me the itinerary?|여행 일정표 좀 보내 주시겠어요?
+C1|depict|dɪˈpɪkt|동사|묘사하다, 그리다|The film depicts life in the 1980s.|그 영화는 1980년대의 삶을 그려요.
+C1|insightful|ˈɪnsaɪtfl|형용사|통찰력 있는|That was an insightful question.|통찰력 있는 질문이었어요.
+C1|naive|naɪˈiːv|형용사|순진해 빠진, 세상을 모르는|I was naive to believe him.|그를 믿다니 제가 순진했어요.
+C1|superficial|ˌsuːpərˈfɪʃl|형용사|피상적인, 얄팍한|We only had a superficial conversation.|우리는 피상적인 대화만 나눴어요.
+C1|harass|həˈræs|동사|괴롭히다, 희롱하다|He was fired for harassing a coworker.|그는 동료를 괴롭혀서 해고됐어요.
+C1|knowledgeable|ˈnɑːlɪdʒəbl|형용사|아는 것이 많은, 박식한|Our guide was very knowledgeable.|우리 가이드는 아는 게 아주 많았어요.
+C1|fiercely|ˈfɪrsli|부사|사납게, 맹렬히|She's fiercely loyal to her friends.|그녀는 친구들에게 무섭도록 의리가 있어요.
+C1|hypocrisy|hɪˈpɑːkrəsi|명사|위선|I can't stand his hypocrisy.|그의 위선은 못 참겠어요.
+C1|portray|pɔːrˈtreɪ|동사|(그림·글·연기로) 나타내다, 연기하다|He portrays a detective in the show.|그는 그 드라마에서 형사를 연기해요.
+C1|oversee|ˌoʊvərˈsiː|동사|감독하다|She oversees the sales team.|그녀는 영업팀을 감독해요.
+C1|hostility|hɑːˈstɪləti|명사|적의, 적대감|I sensed some hostility in his voice.|그의 목소리에서 적대감이 느껴졌어요.
+C1|effortless|ˈefərtləs|형용사|힘이 들지 않는, 수월해 보이는|She makes it look effortless.|그녀가 하면 쉬워 보여요.
+C1|climax|ˈklaɪmæks|명사|절정, 최고조|I missed the climax of the movie.|영화의 절정 부분을 놓쳤어요.
+C1|munch|mʌntʃ|동사|아삭아삭 먹다, 우적우적 먹다|She was munching on an apple.|그녀는 사과를 아삭아삭 먹고 있었어요.
+C1|reassure|ˌriːəˈʃʊr|동사|안심시키다|The doctor reassured me.|의사가 저를 안심시켜 줬어요.
+C1|conserve|kənˈsɜːrv|동사|1. 아껴 쓰다 2. 보존하다|We should conserve water.|물을 아껴 써야 해요.
+C1|insecure|ˌɪnsɪˈkjʊr|형용사|1. 자신이 없는 2. 안전하지 못한|He feels insecure about his looks.|그는 외모에 자신이 없어요.
+C1|conform|kənˈfɔːrm|동사|(규칙·관습 등에) 따르다, 순응하다|He refuses to conform.|그는 남들을 따라가기를 거부해요.
+C1|mingle|ˈmɪŋɡl|동사|1. (사람들과) 어울리다 2. 섞이다|I tried to mingle at the party.|파티에서 사람들과 어울리려고 했어요.
+C1|sarcasm|ˈsɑːrkæzəm|명사|빈정댐, 비꼼|He didn't get my sarcasm.|그는 제가 비꼬는 걸 못 알아들었어요.
+C1|drawback|ˈdrɔːbæk|명사|결점, 문제점|The only drawback is the price.|유일한 단점은 가격이에요.
+C1|vertical|ˈvɜːrtɪkl|형용사|수직의, 세로의|Draw a vertical line here.|여기에 세로선을 그으세요.
+C1|trauma|ˈtraʊmə|명사|정신적 외상, 충격적인 경험|She's still dealing with childhood trauma.|그녀는 아직도 어린 시절의 상처를 극복하는 중이에요.
+C1|chilly|ˈtʃɪli|형용사|쌀쌀한, 추운|It's getting chilly outside.|밖이 쌀쌀해지고 있어요.
+C1|rapport|ræˈpɔːr|명사|(친밀한) 관계, 공감대|She has a good rapport with her clients.|그녀는 고객들과 관계가 좋아요.
+C1|inclusive|ɪnˈkluːsɪv|형용사|1. (가격에) 일체의 비용이 포함된 2. 포괄적인|Is the price inclusive of tax?|세금이 포함된 가격인가요?
+C1|adjustable|əˈdʒʌstəbl|형용사|조절 가능한|The chair height is adjustable.|의자 높이는 조절할 수 있어요.
+C1|indefinitely|ɪnˈdefɪnətli|부사|무기한으로|The event was postponed indefinitely.|행사가 무기한 연기됐어요.
+C1|squander|ˈskwɑːndər|동사|(돈·시간 등을) 함부로 쓰다, 허비하다|He squandered his savings on gambling.|그는 도박으로 저축한 돈을 날렸어요.
+C1|comply|kəmˈplaɪ|동사|(법·명령 등에) 따르다, 준수하다|All drivers must comply with the rules.|모든 운전자는 규정을 준수해야 해요.
+C1|impede|ɪmˈpiːd|동사|지연시키다, 방해하다|Heavy snow impeded our progress.|폭설 때문에 나아가기가 어려웠어요.
+C1|invoice|ˈɪnvɔɪs|명사|송장, 청구서|I'll send you the invoice today.|오늘 청구서를 보내 드릴게요.
+C1|exhaust|ɪɡˈzɔːst|동사|1. 기진맥진하게 하다 2. 다 써 버리다|We've exhausted all our options.|우리는 할 수 있는 방법을 다 써 봤어요.
+C1|isolate|ˈaɪsəleɪt|동사|격리하다, 고립시키다|Don't isolate yourself from your friends.|친구들에게서 스스로를 고립시키지 마세요.
+C1|negligent|ˈneɡlɪdʒənt|형용사|태만한, (업무상) 과실의|The hospital was negligent.|병원 측에 과실이 있었어요.
+C1|alienate|ˈeɪliəneɪt|동사|(사람을) 멀어지게 하다, 소외감을 느끼게 하다|His jokes alienated his coworkers.|그의 농담 때문에 동료들이 멀어졌어요.
+C1|recharge|ˌriːˈtʃɑːrdʒ|동사|1. 재충전하다 2. (휴식으로) 원기를 회복하다|I need a weekend to recharge.|재충전할 주말이 필요해요.
+C1|torment|tɔːrˈment|동사|몹시 괴롭히다, 고통을 주다|Stop tormenting your little brother.|남동생 좀 그만 괴롭혀요.
+C1|robust|roʊˈbʌst|형용사|1. 튼튼한, 건장한 2. 탄탄한|We need a more robust system.|더 탄탄한 시스템이 필요해요.
+C1|isolated|ˈaɪsəleɪtɪd|형용사|외딴, 고립된|They live in an isolated village.|그들은 외딴 마을에 살아요.
+C1|daunting|ˈdɔːntɪŋ|형용사|벅찬, 주눅이 들게 하는|Starting a new job can be daunting.|새 직장을 시작하는 건 벅찰 수 있어요.
+C1|grumble|ˈɡrʌmbl|동사|투덜거리다, 툴툴대다|Stop grumbling and help me.|그만 투덜대고 좀 도와줘요.
+C1|expire|ɪkˈspaɪər|동사|만료되다, 만기가 되다|My passport expires next month.|제 여권이 다음 달에 만료돼요.
+C1|crumble|ˈkrʌmbl|동사|1. 바스러지다 2. 허물어지다|The old wall is crumbling.|오래된 벽이 허물어지고 있어요.
+C1|traumatic|traʊˈmætɪk|형용사|대단히 충격적인, 정신적 외상을 남기는|The accident was a traumatic experience.|그 사고는 매우 충격적인 경험이었어요.
+C1|compel|kəmˈpel|동사|강요하다, ~하게 만들다|I felt compelled to say something.|뭔가 말해야만 할 것 같았어요.
+C1|formulate|ˈfɔːrmjuleɪt|동사|1. (계획 등을) 만들어 내다 2. (생각을) 표현하다|We need to formulate a plan.|계획을 세워야 해요.
+C1|profoundly|prəˈfaʊndli|부사|깊이, 완전히|I was profoundly moved by her speech.|그녀의 연설에 깊이 감동했어요.
+C1|bulky|ˈbʌlki|형용사|부피가 큰|This suitcase is too bulky.|이 여행 가방은 부피가 너무 커요.
+C1|clench|klentʃ|동사|(주먹·이를) 꽉 쥐다, 악물다|I clench my teeth when I sleep.|저는 잘 때 이를 악물어요.
+C1|notable|ˈnoʊtəbl|형용사|주목할 만한, 유명한|There's one notable exception.|주목할 만한 예외가 하나 있어요.
+C1|diversity|daɪˈvɜːrsəti|명사|다양성|I love the diversity of this city.|저는 이 도시의 다양성이 좋아요.
+C1|tantrum|ˈtæntrəm|명사|(아이가) 떼를 씀, 성질을 부림|My son threw a tantrum at the store.|아들이 가게에서 떼를 썼어요.
+C1|gruesome|ˈɡruːsəm|형용사|섬뜩한, 소름 끼치는|The movie was too gruesome for me.|그 영화는 저한테 너무 섬뜩했어요.
+C1|provoke|prəˈvoʊk|동사|1. (반응을) 유발하다 2. 화나게 하다, 도발하다|Don't provoke him.|그를 자극하지 마세요.
+C1|resent|rɪˈzent|동사|분하게 여기다, 억울하게 생각하다|I resent being treated like a child.|어린애 취급받는 게 분해요.
+C1|simplicity|sɪmˈplɪsəti|명사|간단함, 소박함|I like the simplicity of the design.|디자인이 단순해서 좋아요.
+C1|refresh|rɪˈfreʃ|동사|1. 생기를 되찾게 하다 2. (화면을) 새로 고치다|Try refreshing the page.|페이지를 새로 고쳐 보세요.
+C1|reluctantly|rɪˈlʌktəntli|부사|마지못해, 꺼려하여|He reluctantly agreed to go.|그는 마지못해 가기로 했어요.
+C1|relapse|rɪˈlæps|동사|(병이) 재발하다, (나쁜 상태로) 다시 빠지다|He relapsed after a year without drinking.|그는 1년간 술을 끊었다가 다시 마시게 됐어요.
+C1|tedious|ˈtiːdiəs|형용사|지루한, 싫증나는|Filling out these forms is tedious.|이 서류를 작성하는 건 지루해요.
+C1|remorse|rɪˈmɔːrs|명사|회한, 깊은 후회|He showed no remorse.|그는 전혀 뉘우치지 않았어요.
+C1|innovate|ˈɪnəveɪt|동사|혁신하다, 새것을 도입하다|Companies must innovate to survive.|기업은 살아남으려면 혁신해야 해요.
+C1|diverge|daɪˈvɜːrdʒ|동사|갈라지다, 나뉘다|Our paths diverged after college.|대학 졸업 후 우리는 다른 길을 갔어요.
+C1|apprehensive|ˌæprɪˈhensɪv|형용사|걱정되는, 불안한|I'm a little apprehensive about flying.|비행기 타는 게 좀 불안해요.
+C1|obscure|əbˈskjʊr|형용사|1. 잘 알려지지 않은 2. 이해하기 힘든|He likes obscure bands.|그는 잘 알려지지 않은 밴드를 좋아해요.
+C1|remotely|rɪˈmoʊtli|부사|1. 원격으로, 멀리서 2. (부정문에서) 조금도|I work remotely twice a week.|저는 일주일에 두 번 재택근무를 해요.
+C1|circulate|ˈsɜːrkjəleɪt|동사|1. 순환하다 2. (소문 등이) 퍼지다|A strange rumor is circulating.|이상한 소문이 돌고 있어요.
+C1|clutter|ˈklʌtər|명사|잡동사니, 어수선함|I need to get rid of this clutter.|이 잡동사니들을 치워야겠어요.
+C1|elaborate|ɪˈlæbəreɪt|동사|(더) 자세히 말하다, 상술하다|Could you elaborate on that?|그 부분을 더 자세히 말씀해 주시겠어요?
+C1|exhilarating|ɪɡˈzɪləreɪtɪŋ|형용사|아주 신나는, 짜릿한|Skydiving was exhilarating.|스카이다이빙은 정말 짜릿했어요.
+C1|credible|ˈkredəbl|형용사|믿을 수 있는, 신뢰할 만한|Is that a credible source?|그거 믿을 만한 출처예요?
+C1|eccentric|ɪkˈsentrɪk|형용사|괴짜인, 별난|My uncle is a bit eccentric.|우리 삼촌은 좀 별나세요.
+C1|scoff|skɔːf|동사|비웃다, 조롱하다|They scoffed at my idea.|그들은 제 생각을 비웃었어요.
+C1|numb|nʌm|형용사|감각이 없는, 멍한|My fingers are numb from the cold.|추워서 손가락에 감각이 없어요.
+C1|self-conscious|ˌself ˈkɑːnʃəs|형용사|남의 시선을 의식하는|I'm self-conscious about my accent.|제 억양 때문에 남의 시선이 신경 쓰여요.
+C1|accustomed|əˈkʌstəmd|형용사|익숙해진, 길든|I'm accustomed to spicy food.|저는 매운 음식에 익숙해요.
+C1|inherently|ɪnˈherəntli|부사|본질적으로, 선천적으로|There's nothing inherently wrong with it.|그게 본질적으로 잘못된 건 아니에요.
+C1|portable|ˈpɔːrtəbl|형용사|휴대가 쉬운, 휴대용의|I always carry a portable charger.|저는 휴대용 충전기를 늘 가지고 다녀요.
+C1|scenario|səˈnærioʊ|명사|시나리오, (예상되는) 상황 전개|What's the worst-case scenario?|최악의 경우는 어떤 상황인가요?
+C1|fatigue|fəˈtiːɡ|명사|피로|I'm still suffering from fatigue.|아직도 피로에 시달리고 있어요.
+C1|detest|dɪˈtest|동사|몹시 싫어하다, 혐오하다|I detest getting up early.|저는 일찍 일어나는 걸 몹시 싫어해요.
+C1|vicious|ˈvɪʃəs|형용사|잔인한, 포악한, 악랄한|It's a vicious circle.|그건 악순환이에요.
+C1|shed|ʃed|동사|1. (눈물 등을) 흘리다 2. 없애다, 벗다|I'm trying to shed a few pounds.|살을 몇 킬로 빼려고 해요.
+C1|bliss|blɪs|명사|더없는 행복, 지복|A day with no meetings is pure bliss.|회의 없는 하루는 더없는 행복이에요.
+C1|perceptive|pərˈseptɪv|형용사|지각 있는, 예리한|You're very perceptive.|정말 예리하시네요.
+C1|provocative|prəˈvɑːkətɪv|형용사|도발적인, 화를 돋우려는|He made a provocative comment.|그는 도발적인 말을 했어요.
+C1|flattery|ˈflætəri|명사|아첨|Flattery will get you nowhere.|아첨해도 소용없어요.
+C1|flourish|ˈflɜːrɪʃ|동사|번창하다, 잘 자라다|Her business is flourishing.|그녀의 사업은 번창하고 있어요.
+C1|cynical|ˈsɪnɪkl|형용사|냉소적인|You're being too cynical.|너무 냉소적으로 보시네요.
+C1|ruthless|ˈruːθləs|형용사|무자비한, 가차 없는|He's a ruthless businessman.|그는 가차 없는 사업가예요.
+C1|insensitive|ɪnˈsensətɪv|형용사|(남의 기분에) 둔감한, 무신경한|That was an insensitive joke.|그건 무신경한 농담이었어요.
+C1|candid|ˈkændɪd|형용사|솔직한, 숨김없는|Thank you for being so candid.|그렇게 솔직하게 말해 줘서 고마워요.
+C1|instinctively|ɪnˈstɪŋktɪvli|부사|본능적으로|I instinctively covered my face.|저는 본능적으로 얼굴을 가렸어요.
+C1|gadget|ˈɡædʒɪt|명사|(작고 유용한) 기기, 도구|He loves new gadgets.|그는 새로운 기기를 아주 좋아해요.
+C1|speculate|ˈspekjuleɪt|동사|1. 추측하다, 짐작하다 2. 투기하다|I don't want to speculate about the reason.|이유를 추측하고 싶지는 않아요.
+C1|sarcastic|sɑːrˈkæstɪk|형용사|빈정대는, 비꼬는|Are you being sarcastic?|지금 비꼬는 거예요?
+C1|reminisce|ˌremɪˈnɪs|동사|추억에 잠기다, 회상하다|We reminisced about our school days.|우리는 학창 시절을 회상했어요.
+C1|embark|ɪmˈbɑːrk|동사|1. 승선하다 2. (새로운 일을) 시작하다|She embarked on a new career.|그녀는 새로운 일을 시작했어요.
+C1|tailor|ˈteɪlər|동사|(필요에) 맞추다, 조정하다|We tailor the course to your needs.|저희는 필요에 맞춰 과정을 조정해 드려요.
+C1|stagger|ˈstæɡər|동사|비틀거리다, 휘청거리다|He staggered out of the bar.|그는 비틀거리며 술집에서 나왔어요.
+C1|stamina|ˈstæmɪnə|명사|체력, 지구력|I run to build up my stamina.|체력을 기르려고 달리기를 해요.
+C1|constraint|kənˈstreɪnt|명사|제약, 제한|We have time constraints.|우리는 시간 제약이 있어요.
+C1|sentimental|ˌsentɪˈmentl|형용사|정서적인, 감상적인|This ring has sentimental value.|이 반지는 저에게 정서적인 의미가 있어요.
+C1|bribe|braɪb|동사|뇌물을 주다, 매수하다|He tried to bribe a police officer.|그는 경찰에게 뇌물을 주려고 했어요.
+C1|unconventional|ˌʌnkənˈvenʃənl|형용사|관습에 얽매이지 않는, 독특한|She has an unconventional lifestyle.|그녀는 생활 방식이 독특해요.
+C1|substantially|səbˈstænʃəli|부사|상당히, 많이|Prices have risen substantially.|가격이 상당히 올랐어요.
+C1|snooze|snuːz|동사|잠깐 자다, 눈을 붙이다|Dad is snoozing on the sofa.|아빠가 소파에서 잠깐 주무시고 계세요.
+C1|beforehand|bɪˈfɔːrhænd|부사|사전에, 미리|Let me know beforehand if you're coming.|오실 거면 미리 알려 주세요.
+C1|plummet|ˈplʌmɪt|동사|곤두박질치다, 급락하다|House prices have plummeted.|집값이 급락했어요.
+C1|crave|kreɪv|동사|갈망하다, 간절히 원하다|I'm craving something sweet.|단 게 너무 당겨요.
+C1|elusive|iˈluːsɪv|형용사|찾기 힘든, 달성하기 힘든|A good night's sleep has been elusive.|요즘 푹 자기가 힘들어요.
+C1|hostile|ˈhɑːstl|형용사|적대적인|Why are you being so hostile?|왜 그렇게 적대적으로 굴어요?
+C1|tactful|ˈtæktfl|형용사|요령 있는, 눈치 있는|Try to be more tactful next time.|다음엔 좀 더 눈치 있게 말해 봐요.
+C1|temperament|ˈtemprəmənt|명사|기질, 성미|This dog has a gentle temperament.|이 개는 성질이 온순해요.
+C1|resilience|rɪˈzɪliəns|명사|회복력, 탄성|Kids have amazing resilience.|아이들은 회복력이 놀라워요.
+C1|plunge|plʌndʒ|동사|1. 뛰어들다 2. 급락하다|He plunged into the cold water.|그는 차가운 물속으로 뛰어들었어요.
+C1|plausible|ˈplɔːzəbl|형용사|타당한 것 같은, 그럴듯한|That sounds like a plausible excuse.|그럴듯한 핑계로 들리네요.
+C1|spacious|ˈspeɪʃəs|형용사|널찍한|The living room is very spacious.|거실이 아주 널찍해요.
+C1|flatter|ˈflætər|동사|아첨하다, 알랑거리다|Are you trying to flatter me?|저한테 아첨하는 거예요?
+C1|sacrifice|ˈsækrɪfaɪs|동사|희생하다|She sacrificed a lot for her kids.|그녀는 아이들을 위해 많은 것을 희생했어요.
+C1|meaningless|ˈmiːnɪŋləs|형용사|의미 없는, 무의미한|It was just a meaningless argument.|그냥 의미 없는 말다툼이었어요.
+C1|hypocritical|ˌhɪpəˈkrɪtɪkl|형용사|위선적인|It would be hypocritical of me to complain.|제가 불평하면 위선적이겠죠.
+C1|stuffy|ˈstʌfi|형용사|(환기가 안 되어) 답답한, 퀴퀴한|It's stuffy in here. Can I open a window?|여기 답답하네요. 창문 좀 열어도 될까요?
+C1|degrade|dɪˈɡreɪd|동사|1. 비하하다 2. (질을) 떨어뜨리다|Don't degrade yourself like that.|자신을 그렇게 비하하지 마세요.
+C1|timid|ˈtɪmɪd|형용사|소심한, 용기가 없는|I was a timid child.|저는 소심한 아이였어요.
+C1|privileged|ˈprɪvəlɪdʒd|형용사|특권을 가진, 영광스러운|I feel privileged to work with you.|함께 일하게 되어 영광이에요.
+C1|spontaneous|spɑːnˈteɪniəs|형용사|즉흥적인, 자발적인|Let's do something spontaneous.|뭔가 즉흥적인 걸 해 봐요.
+C1|malfunction|ˌmælˈfʌŋkʃn|동사|제대로 작동하지 않다|My laptop is malfunctioning again.|제 노트북이 또 오작동해요.
+C1|confide|kənˈfaɪd|동사|(비밀을) 털어놓다|She confided in me about her divorce.|그녀는 이혼에 대해 저에게 털어놓았어요.
+C1|align|əˈlaɪn|동사|나란히 맞추다, 일치시키다|Our goals don't really align.|우리의 목표는 잘 맞지 않아요.
+C2|collide|kəˈlaɪd|동사|충돌하다, 부딪치다|Two bikes collided at the corner.|모퉁이에서 자전거 두 대가 충돌했어요.
+C2|uncanny|ʌnˈkæni|형용사|이상한, 묘한|You bear an uncanny resemblance to him.|당신은 묘하게 그를 닮았어요.
+C2|residual|rɪˈzɪdʒuəl|형용사|남은, 잔여의|I still have some residual pain.|아직 통증이 조금 남아 있어요.
+C2|allusion|əˈluːʒn|명사|암시, 넌지시 하는 언급|I didn't get the allusion.|저는 그 암시를 이해하지 못했어요.
+C2|paradoxical|ˌpærəˈdɑːksɪkl|형용사|역설적인, 모순적인|It sounds paradoxical, but it's true.|역설적으로 들리지만 사실이에요.
+C2|innuendo|ˌɪnjuˈendoʊ|명사|빗대어 하는 말, (주로 성적인) 암시|I'm tired of his constant innuendo.|그의 끊임없는 빗대는 말이 지긋지긋해요.
+C2|materialistic|məˌtɪriəˈlɪstɪk|형용사|물질주의적인|People are too materialistic these days.|요즘 사람들은 너무 물질주의적이에요.
+C2|patronize|ˈpeɪtrənaɪz|동사|1. (윗사람 행세하며) 깔보는 듯이 대하다 2. (가게를) 애용하다|Please don't patronize me.|저를 가르치려 들지 마세요.
+C2|mull over|mʌl ˈoʊvər|구동사|~을 숙고하다|I need time to mull it over.|찬찬히 생각할 시간이 필요해요.
+C2|contrive|kənˈtraɪv|동사|1. 용케 ~하다 2. 고안하다, 꾸미다|She contrived to avoid the question.|그녀는 용케 그 질문을 피했어요.
+C2|solicit|səˈlɪsɪt|동사|간청하다, (돈·정보 등을) 구하다|They solicited donations door to door.|그들은 집집마다 다니며 기부를 요청했어요.
+C2|reclusive|rɪˈkluːsɪv|형용사|세상을 등진, 은둔한|He became reclusive after he retired.|그는 은퇴 후 은둔 생활을 했어요.
+C2|menial|ˈmiːniəl|형용사|하찮은, (일이) 천한|I started out doing menial jobs.|저는 허드렛일부터 시작했어요.
+C2|euphoric|juːˈfɔːrɪk|형용사|(일시적으로) 크나큰 행복감에 빠진|We were euphoric after the win.|우리는 승리 후 엄청난 행복감에 빠졌어요.
+C2|figuratively|ˈfɪɡjərətɪvli|부사|비유적으로|I meant it figuratively, not literally.|문자 그대로가 아니라 비유적으로 한 말이에요.
+C2|reconcile|ˈrekənsaɪl|동사|1. 화해시키다 2. 조화시키다|They reconciled after years of silence.|그들은 몇 년간 연락을 끊었다가 화해했어요.
+C2|meticulously|məˈtɪkjələsli|부사|꼼꼼하게, 세심하게|He meticulously planned the trip.|그는 여행을 꼼꼼하게 계획했어요.
+C2|jargon|ˈdʒɑːrɡən|명사|(특정 분야의) 전문 용어|Please explain it without the jargon.|전문 용어 없이 설명해 주세요.
+C2|tenacious|təˈneɪʃəs|형용사|집요한, 끈질긴|She's a tenacious negotiator.|그녀는 끈질긴 협상가예요.
+C2|unobtrusive|ˌʌnəbˈtruːsɪv|형용사|지나치게 눈에 띄지 않는|The waiters were polite and unobtrusive.|웨이터들은 공손하고 있는 듯 없는 듯했어요.
+C2|callous|ˈkæləs|형용사|냉담한, 매정한|That was a callous remark.|그건 매정한 말이었어요.
+C2|adhere|ədˈhɪr|동사|1. 들러붙다 2. (규칙 등을) 고수하다|Please adhere to the schedule.|일정을 지켜 주세요.
+C2|hypothetical|ˌhaɪpəˈθetɪkl|형용사|가상적인, 가설의|It's just a hypothetical question.|그냥 가정해서 묻는 거예요.
+C2|deficient|dɪˈfɪʃnt|형용사|부족한, 결핍된|I'm deficient in vitamin D.|저는 비타민 D가 부족해요.
+C2|qualm|kwɑːm|명사|거리낌, 양심의 가책|I have no qualms about quitting.|그만두는 데 아무 거리낌이 없어요.
+C2|wistful|ˈwɪstfl|형용사|아쉬워하는, 애석해하는|She gave a wistful smile.|그녀는 아쉬운 듯한 미소를 지었어요.
+C2|euphemism|ˈjuːfəmɪzəm|명사|완곡 어구, 완곡한 표현|"Passed away" is a euphemism for "died."|"돌아가셨다"는 "죽었다"의 완곡한 표현이에요.
+C2|stabilize|ˈsteɪbəlaɪz|동사|안정되다, 안정시키다|His condition has stabilized.|그의 상태가 안정됐어요.
+C2|disparaging|dɪˈspærɪdʒɪŋ|형용사|폄하하는, 얕보는|He made a disparaging remark about my job.|그는 제 직업을 얕보는 말을 했어요.
+C2|ruminate|ˈruːmɪneɪt|동사|곰곰이 생각하다, 되새기다|Don't ruminate on past mistakes.|지난 실수를 자꾸 되새기지 마세요.
+C2|prolong|prəˈlɔːŋ|동사|연장시키다, 늘리다|Let's not prolong this argument.|이 말다툼을 더 끌지 맙시다.
+C2|elated|ɪˈleɪtɪd|형용사|마냥 행복해하는, 신이 난|She was elated by the news.|그녀는 그 소식에 매우 기뻐했어요.
+C2|unravel|ʌnˈrævl|동사|1. (실·매듭이) 풀리다 2. (수수께끼를) 풀다|His story began to unravel.|그의 이야기는 앞뒤가 안 맞기 시작했어요.
+C2|dampen|ˈdæmpən|동사|1. (물에) 적시다 2. (기세를) 꺾다|Nothing could dampen her spirits.|그 무엇도 그녀의 기분을 꺾을 수 없었어요.
+C2|prone|proʊn|형용사|(좋지 않은 일을) 하기 쉬운, ~의 경향이 있는|I'm prone to headaches.|저는 두통이 잘 생겨요.
+C2|emulate|ˈemjuleɪt|동사|(흠모하여) 모방하다, 따라가려 하다|She hopes to emulate her mother's success.|그녀는 어머니처럼 성공하기를 바라요.
+C2|nostalgic|nəˈstældʒɪk|형용사|향수를 불러일으키는, 옛날을 그리워하는|This song makes me nostalgic.|이 노래를 들으면 옛날이 그리워져요.
+C2|condone|kənˈdoʊn|동사|(잘못을) 묵과하다, 용납하다|I can't condone that behavior.|그런 행동은 용납할 수 없어요.
+C2|grievance|ˈɡriːvəns|명사|불만, 고충|He has a grievance against his boss.|그는 상사에게 불만이 있어요.
+C2|dubiously|ˈduːbiəsli|부사|의심스럽게, 미심쩍은 듯이|She looked at me dubiously.|그녀는 미심쩍은 듯 저를 봤어요.
+C2|babble|ˈbæbl|동사|횡설수설하다, 지껄이다|Sorry, I'm babbling.|미안해요, 제가 횡설수설하네요.
+C2|subsidize|ˈsʌbsɪdaɪz|동사|보조금을 주다|My company subsidizes lunch.|우리 회사는 점심값을 보조해 줘요.
+C2|adept|əˈdept|형용사|능숙한|She's adept at handling complaints.|그녀는 불만 처리에 능숙해요.
+C2|malice|ˈmælɪs|명사|악의, 적의|There was no malice in his comment.|그의 말에 악의는 없었어요.
+C2|assimilate|əˈsɪməleɪt|동사|1. 동화되다 2. (지식 등을) 완전히 이해하다|It took me years to assimilate.|제가 동화되는 데 몇 년이 걸렸어요.
+C2|remorseful|rɪˈmɔːrsfl|형용사|깊이 뉘우치는|He seemed genuinely remorseful.|그는 진심으로 뉘우치는 것 같았어요.
+C2|menacing|ˈmenəsɪŋ|형용사|위협적인, 해를 끼칠 듯한|He gave me a menacing look.|그가 위협적인 눈빛으로 저를 봤어요.
+C2|palatable|ˈpælətəbl|형용사|1. 맛있는, 입에 맞는 2. 받아들일 만한|The food was barely palatable.|음식은 겨우 먹을 만했어요.
+C2|coax|koʊks|동사|구슬리다, 달래다|I coaxed the cat out from under the bed.|침대 밑에 있는 고양이를 달래서 나오게 했어요.
+C2|succumb|səˈkʌm|동사|굴복하다, 무릎을 꿇다|I finally succumbed to temptation.|결국 유혹에 지고 말았어요.
+C2|superfluous|suːˈpɜːrfluəs|형용사|(더 이상) 필요치 않은, 불필요한|Cut any superfluous details.|불필요한 내용은 다 빼세요.
+C2|interrogate|ɪnˈterəɡeɪt|동사|심문하다, 추궁하다|Stop interrogating me!|나 좀 그만 추궁해요!
+C2|merit|ˈmerɪt|명사|가치, 장점|Your idea has merit.|당신 생각은 일리가 있어요.
+C2|idiosyncratic|ˌɪdiəsɪŋˈkrætɪk|형용사|(개인에게) 특유한, 색다른|He has an idiosyncratic way of speaking.|그는 말투가 특이해요.
+C2|fluctuate|ˈflʌktʃueɪt|동사|변동을 거듭하다, 오르내리다|My weight fluctuates a lot.|저는 체중이 자주 오르내려요.
+C2|clinch|klɪntʃ|동사|(성공을) 확정 짓다, 성사시키다|We finally clinched the deal.|마침내 거래를 성사시켰어요.
+C2|brevity|ˈbrevəti|명사|간결성, 짧음|I appreciate the brevity of your email.|이메일을 간결하게 써 주셔서 감사해요.
+C2|meticulous|məˈtɪkjələs|형용사|꼼꼼한, 세심한|He's meticulous about his work.|그는 일에 아주 꼼꼼해요.
+C2|tenacity|təˈnæsəti|명사|끈기, 고집|I admire her tenacity.|저는 그녀의 끈기를 존경해요.
+C2|solitude|ˈsɑːlətuːd|명사|(특히 즐거운) 고독|I enjoy the solitude of early mornings.|저는 이른 아침의 고독을 즐겨요.
+C2|fallacy|ˈfæləsi|명사|(많은 이들이 옳다고 믿는) 틀린 생각, 오류|It's a fallacy that money buys happiness.|돈으로 행복을 살 수 있다는 건 틀린 생각이에요.
+C2|aberration|ˌæbəˈreɪʃn|명사|일탈, 이례적인 일|His bad mood was just an aberration.|그가 기분이 나빴던 건 이례적인 일이었어요.
+C2|antidote|ˈæntidoʊt|명사|해독제, 해결책|Laughter is a good antidote to stress.|웃음은 스트레스의 좋은 해독제예요.
+C2|squint|skwɪnt|동사|눈을 가늘게 뜨고 보다|I had to squint to read the sign.|표지판을 읽으려고 눈을 찡그려야 했어요.
+C2|austere|ɔːˈstɪr|형용사|1. 소박한, 꾸밈없는 2. 근엄한|They live an austere life.|그들은 검소하게 살아요.
+C2|wholly|ˈhoʊlli|부사|완전히, 전적으로|I'm not wholly convinced.|완전히 납득이 되지는 않아요.
+C2|intrinsic|ɪnˈtrɪnzɪk|형용사|고유한, 본질적인|The coin has no intrinsic value.|그 동전 자체에는 아무 가치가 없어요.
+C2|breadwinner|ˈbredwɪnər|명사|(집안의) 생계비를 버는 사람, 가장|My wife is the main breadwinner.|우리 집은 아내가 주로 생계를 책임져요.
+C2|vandalize|ˈvændəlaɪz|동사|(공공 기물을) 파손하다|Someone vandalized the bus stop.|누군가 버스 정류장을 파손했어요.
+C2|tacitly|ˈtæsɪtli|부사|암묵적으로|They tacitly agreed not to discuss it.|그들은 그 얘기를 하지 않기로 암묵적으로 합의했어요.
+C2|arcane|ɑːrˈkeɪn|형용사|신비로운, 불가사의한, 소수만 아는|The tax rules are arcane.|세금 규정은 아는 사람만 알 정도로 어려워요.
+C2|reconciliation|ˌrekənsɪliˈeɪʃn|명사|화해, 조화|There's no chance of reconciliation.|화해할 가능성은 없어요.
+C2|surreptitious|ˌsɜːrəpˈtɪʃəs|형용사|은밀한, 슬쩍 하는|He took a surreptitious look at his watch.|그는 슬쩍 시계를 봤어요.
+C2|counterproductive|ˌkaʊntərprəˈdʌktɪv|형용사|역효과를 낳는|Yelling at him is counterproductive.|그에게 소리 지르는 건 역효과예요.
+C2|skew|skjuː|동사|왜곡하다|A few bad reviews skewed the average.|나쁜 후기 몇 개가 평균을 왜곡했어요.
+C2|malicious|məˈlɪʃəs|형용사|악의적인|Someone is spreading malicious rumors.|누군가 악의적인 소문을 퍼뜨리고 있어요.
+C2|hindsight|ˈhaɪndsaɪt|명사|(일이 다 벌어진 뒤에) 사정을 다 알게 됨, 뒤늦은 깨달음|In hindsight, I should have said no.|지나고 보니 거절했어야 했어요.
+C2|pervasive|pərˈveɪsɪv|형용사|만연하는, (구석구석) 퍼지는|Smartphones are pervasive these days.|요즘 스마트폰은 어디에나 있어요.
+C2|wayward|ˈweɪwərd|형용사|다루기 힘든, 제멋대로인|He worries about his wayward son.|그는 제멋대로인 아들을 걱정해요.
+C2|rickety|ˈrɪkəti|형용사|곧 무너질 듯한, 흔들거리는|Don't sit on that rickety chair.|저 흔들거리는 의자에 앉지 마세요.
+C2|embody|ɪmˈbɑːdi|동사|상징하다, 구현하다|She embodies everything I admire.|그녀는 제가 존경하는 모든 것을 갖추고 있어요.
+C2|instantaneously|ˌɪnstənˈteɪniəsli|부사|즉각적으로, 순간적으로|The app translates speech instantaneously.|그 앱은 말을 즉각 번역해요.
+C2|authenticity|ˌɔːθenˈtɪsəti|명사|진짜임, 진품임|They checked the painting's authenticity.|그들은 그 그림이 진품인지 확인했어요.
+C2|diminish|dɪˈmɪnɪʃ|동사|줄어들다, 약해지다, 깎아내리다|The pain gradually diminished.|통증이 점점 줄어들었어요.
+C2|imperceptible|ˌɪmpərˈseptəbl|형용사|(너무 작아서) 감지할 수 없는|The change was almost imperceptible.|그 변화는 거의 알아챌 수 없었어요.
+C2|aptitude|ˈæptɪtuːd|명사|소질, 적성|He has an aptitude for math.|그는 수학에 소질이 있어요.
+C2|topple|ˈtɑːpl|동사|1. 넘어지다, 넘어뜨리다 2. (정권 등을) 무너뜨리다|The pile of books toppled over.|책 더미가 와르르 넘어졌어요.
+C2|detract|dɪˈtrækt|동사|(~의 가치를) 떨어뜨리다, 손상시키다|The rain didn't detract from our fun.|비가 와도 재미는 줄지 않았어요.
+C2|indignant|ɪnˈdɪɡnənt|형용사|분개한, 분해하는|She was indignant at the accusation.|그녀는 그 비난에 분개했어요.
+C2|ephemeral|ɪˈfemərəl|형용사|수명이 짧은, 덧없는|Fame is often ephemeral.|명성은 덧없는 경우가 많아요.
+C2|nonchalant|ˌnɑːnʃəˈlɑːnt|형용사|태연한, 무심한 듯한|He tried to look nonchalant.|그는 태연해 보이려고 했어요.
+C2|opaque|oʊˈpeɪk|형용사|1. 불투명한 2. 불분명한|The bathroom window is opaque.|욕실 창문은 불투명해요.
+C2|lament|ləˈment|동사|애통해하다, 한탄하다|He lamented the loss of his youth.|그는 잃어버린 젊음을 한탄했어요.
+C2|drudgery|ˈdrʌdʒəri|명사|힘들고 단조로운 일|Dishwashers save us from drudgery.|식기세척기는 고된 일을 덜어 줘요.
+C2|rebuke|rɪˈbjuːk|동사|질책하다, 꾸짖다|The judge rebuked the lawyer.|판사가 변호사를 질책했어요.
+C2|haphazard|hæpˈhæzərd|형용사|무계획적인, 되는대로의|His filing system is haphazard.|그의 서류 정리는 되는대로예요.
+C2|ostensibly|ɑːˈstensəbli|부사|표면상으로는|He came ostensibly to help.|그는 표면상으로는 도우러 왔어요.
+C2|eminent|ˈemɪnənt|형용사|저명한, 탁월한|Her father is an eminent scientist.|그녀의 아버지는 저명한 과학자예요.
+C2|protrude|proʊˈtruːd|동사|튀어나오다, 돌출되다|A nail was protruding from the wall.|벽에 못이 튀어나와 있었어요.
+C2|equilibrium|ˌiːkwɪˈlɪbriəm|명사|평형, (마음의) 평정|Yoga helps me keep my equilibrium.|요가는 마음의 평정을 유지하는 데 도움이 돼요.
+C2|denounce|dɪˈnaʊns|동사|맹렬히 비난하다, 고발하다|He publicly denounced the decision.|그는 그 결정을 공개적으로 비난했어요.
+C2|hinder|ˈhɪndər|동사|저해하다, 못하게 막다|Stress can hinder your recovery.|스트레스는 회복을 저해할 수 있어요.
+C2|agile|ˈædʒl|형용사|날렵한, 민첩한|She's still agile at seventy.|그녀는 일흔에도 여전히 민첩해요.
+C2|treacherous|ˈtretʃərəs|형용사|1. 기만적인, 믿을 수 없는 2. (겉보기와 달리) 위험한|The roads are treacherous in winter.|겨울에는 도로가 위험해요.
+C2|colloquial|kəˈloʊkwiəl|형용사|구어의, 일상적인 대화체의|It's a colloquial expression.|그건 구어체 표현이에요.
+C2|opulent|ˈɑːpjələnt|형용사|호화로운, 부유한|The hotel lobby was opulent.|호텔 로비가 호화로웠어요.
+C2|patchy|ˈpætʃi|형용사|1. 군데군데 있는 2. 고르지 못한|The phone signal is patchy here.|여기는 전화 신호가 잡혔다 안 잡혔다 해요.
+C2|hamper|ˈhæmpər|동사|(움직임·진행을) 방해하다|Bad weather hampered the search.|악천후가 수색을 방해했어요.
+C2|hysterical|hɪˈsterɪkl|형용사|1. 히스테리 상태의 2. 너무나도 웃기는|He became hysterical with fear.|그는 두려움에 제정신이 아니었어요.
+C2|abhor|əbˈhɔːr|동사|(도덕적 이유로) 혐오하다|I abhor any kind of violence.|저는 어떤 종류의 폭력도 혐오해요.
+C2|melancholy|ˈmelənkɑːli|형용사|(아주) 구슬픈, 울적한|It's a beautiful but melancholy song.|아름답지만 구슬픈 노래예요.
+C2|nostalgia|nəˈstældʒə|명사|향수|I felt a wave of nostalgia.|갑자기 향수가 밀려왔어요.
+C2|hitherto|ˌhɪðərˈtuː|부사|지금까지, 그때까지|It was a hitherto unknown species.|그건 그때까지 알려지지 않은 종이었어요.
+C2|snippet|ˈsnɪpɪt|명사|(작은) 정보, (대화·음악 등의) 한 토막|I overheard snippets of their conversation.|그들의 대화를 몇 토막 엿들었어요.
+C2|bogus|ˈboʊɡəs|형용사|가짜의, 위조의|He gave them a bogus address.|그는 그들에게 가짜 주소를 줬어요.
+C2|aghast|əˈɡæst|형용사|경악한, 겁에 질린|I was aghast at the price.|가격을 보고 경악했어요.
+C2|embed|ɪmˈbed|동사|(단단히) 박다, 끼워 넣다|You can embed a video in the page.|페이지에 영상을 넣을 수 있어요.
+C2|surge|sɜːrdʒ|동사|1. 밀려들다 2. 급증하다|The crowd surged forward.|군중이 앞으로 밀려들었어요.
+C2|mediocrity|ˌmiːdiˈɑːkrəti|명사|(썩 뛰어나지 않은) 보통, 평범|Don't settle for mediocrity.|평범함에 안주하지 마세요.
+C2|notoriously|noʊˈtɔːriəsli|부사|악명 높게|He's notoriously bad with names.|그는 이름을 못 외우기로 악명 높아요.
+C2|feign|feɪn|동사|~인 척하다, 가장하다|He feigned illness to skip work.|그는 결근하려고 아픈 척했어요.
+C2|ironic|aɪˈrɑːnɪk|형용사|반어적인, 아이러니한|It's ironic that the fire station burned down.|소방서가 불타다니 아이러니하네요.
+C2|contemptuous|kənˈtemptʃuəs|형용사|경멸하는, 업신여기는|He was contemptuous of the rules.|그는 규칙을 업신여겼어요.
+C2|derelict|ˈderəlɪkt|형용사|버려진, 유기된|They turned a derelict factory into a cafe.|그들은 버려진 공장을 카페로 바꿨어요.
+C2|stringent|ˈstrɪndʒənt|형용사|(규정 등이) 엄중한, 엄격한|The airport has stringent security.|그 공항은 보안이 엄격해요.
+C2|indignantly|ɪnˈdɪɡnəntli|부사|분개하여|"That's not true!" she said indignantly.|"그건 사실이 아니에요!" 그녀가 분개하며 말했어요.
+C2|huddle|ˈhʌdl|동사|(춥거나 무서워서) 옹송그리며 모이다|We huddled around the heater.|우리는 난로 주위에 옹기종기 모였어요.
+C2|knack|næk|명사|재주, 요령|She has a knack for languages.|그녀는 언어에 재주가 있어요.
+C2|resuscitate|rɪˈsʌsɪteɪt|동사|소생시키다|The paramedics resuscitated him.|구급대원들이 그를 소생시켰어요.
+C2|painstaking|ˈpeɪnzteɪkɪŋ|형용사|공들인|It took years of painstaking work.|몇 년간 공들인 작업이 필요했어요.
+C2|unnerve|ˌʌnˈnɜːrv|동사|불안하게 만들다, 자신감을 잃게 하다|His silence unnerved me.|그의 침묵이 저를 불안하게 했어요.
+C2|autonomous|ɔːˈtɑːnəməs|형용사|자주적인, 자율적인|Autonomous cars are already on the road.|자율 주행차는 이미 도로를 달리고 있어요.
+C2|anonymity|ˌænəˈnɪməti|명사|익명(성)|She spoke on condition of anonymity.|그녀는 익명을 조건으로 말했어요.
+C2|fabricate|ˈfæbrɪkeɪt|동사|(거짓 정보를) 날조하다, 조작하다|He fabricated the whole story.|그는 이야기를 전부 지어냈어요.
+C2|irrevocable|ɪˈrevəkəbl|형용사|변경할 수 없는, 돌이킬 수 없는|The decision is irrevocable.|그 결정은 돌이킬 수 없어요.
+C2|jarring|ˈdʒɑːrɪŋ|형용사|귀에 거슬리는, 부조화의|The bright color was jarring.|그 밝은 색은 눈에 거슬렸어요.
+C2|meager|ˈmiːɡər|형용사|메마른, 빈약한|He lives on a meager income.|그는 얼마 안 되는 수입으로 살아가요.
+C2|impeccable|ɪmˈpekəbl|형용사|흠잡을 데 없는|Her English is impeccable.|그녀의 영어는 흠잡을 데 없어요.
+C2|hoist|hɔɪst|동사|(밧줄·장비로) 들어 올리다, 끌어 올리다|He hoisted the bag onto his shoulder.|그는 가방을 어깨에 들어 올렸어요.
+C2|quiver|ˈkwɪvər|동사|(가볍게) 떨리다|Her voice quivered with emotion.|그녀의 목소리가 감정에 북받쳐 떨렸어요.
+C2|rhetoric|ˈretərɪk|명사|미사여구, 수사법|It's just empty rhetoric.|그건 공허한 미사여구일 뿐이에요.
+C2|vicinity|vəˈsɪnəti|명사|부근, 인근|Is there a hospital in the vicinity?|이 부근에 병원이 있나요?
+C2|recuperate|rɪˈkuːpəreɪt|동사|(병·부상에서) 회복하다, 몸조리하다|She's recuperating at home after surgery.|그녀는 수술 후 집에서 몸조리하고 있어요.
+C2|allude|əˈluːd|동사|암시하다, 넌지시 언급하다|What are you alluding to?|무슨 얘기를 돌려 하는 거예요?
+C2|haughty|ˈhɔːti|형용사|거만한, 오만한|She gave me a haughty look.|그녀는 거만한 눈빛으로 저를 봤어요.
+C2|arduous|ˈɑːrdʒuəs|형용사|몹시 힘든, 고된|It was a long and arduous hike.|길고 고된 산행이었어요.
+C2|forlorn|fərˈlɔːrn|형용사|쓸쓸해 보이는, 황량한|The dog looked forlorn in the rain.|빗속의 개가 쓸쓸해 보였어요.
+C2|preconception|ˌpriːkənˈsepʃn|명사|선입견, 예상|Try to forget your preconceptions.|선입견을 버리려고 해 보세요.
+C2|inexorably|ɪnˈeksərəbli|부사|냉혹하게, 멈출 수 없이|Prices are rising inexorably.|물가가 멈출 줄 모르고 오르고 있어요.
+C2|loiter|ˈlɔɪtər|동사|어슬렁거리다, 서성거리다|Teenagers were loitering outside the store.|십 대들이 가게 밖에서 어슬렁거리고 있었어요.

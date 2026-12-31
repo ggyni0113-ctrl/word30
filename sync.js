@@ -1,5 +1,5 @@
 // 두 기기 기록 맞추기: 사용자 GitHub 계정의 비밀 Gist 파일 하나에 저장한다.
-import { cleanState, mergeStates } from "./core.js";
+import { cleanAll, mergeAll } from "./core.js";
 const API = "https://api.github.com/gists", FILE = "word30-progress.json";
 
 export class SyncError extends Error {}
@@ -36,9 +36,9 @@ export async function syncState(token, getLocal) {
   }
   const file = (await call(token, `${API}/${id}`)).files[FILE];
   let remote = null;
-  try { remote = cleanState(JSON.parse(file.truncated ? await (await fetch(file.raw_url, { cache: "no-store" })).text() : file.content)); } catch { /* 아래에서 처리 */ }
+  try { remote = cleanAll(JSON.parse(file.truncated ? await (await fetch(file.raw_url, { cache: "no-store" })).text() : file.content)); } catch { /* 아래에서 처리 */ }
   if (!remote) throw new SyncError("저장된 기록 파일을 읽을 수 없어 덮어쓰지 않았습니다");
-  const merged = mergeStates(getLocal(), remote);
+  const merged = mergeAll(getLocal(), remote);
   if (pack(merged) !== pack(remote))
     await call(token, `${API}/${id}`, { method: "PATCH", body: JSON.stringify({ files: { [FILE]: { content: pack(merged) } } }) });
   return merged;
