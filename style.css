@@ -1,0 +1,52 @@
+:root{--desk:#E3E8EE;--paper:#fff;--ink:#1C2B45;--soft:#5B6A82;--line:#D3DAE3;--mark:#FFE45C;--red:#C8283F;--redbg:#FBE4E7;
+--ko:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--en:-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--ko);color:var(--ink);background:var(--paper);font-size:16px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(64px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid #A9B4C3;background:var(--paper);border-radius:6px;min-height:44px;padding:8px 16px;touch-action:manipulation}
+button.main{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #3F7BD9;outline-offset:2px}
+button:disabled{cursor:default;opacity:1}
+.view{display:none;padding:20px}
+body[data-tab=words] #words,body[data-tab=exam] #exam,body[data-tab=cal] #cal{display:block}
+h1{font-size:24px;line-height:1.3}
+.soft{color:var(--soft);font-size:14px}.en{font-family:var(--en)}.red{color:var(--red)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.between{justify-content:space-between}
+#tabs{position:fixed;inset:auto 0 0;display:flex;background:var(--desk);padding-bottom:env(safe-area-inset-bottom);z-index:2}
+#tabs button{flex:1;border:0;border-radius:0;background:none;min-height:60px;color:var(--soft)}
+#tabs button[aria-current=page]{color:var(--ink);font-weight:700;box-shadow:inset 0 4px var(--ink)}
+.head{margin-bottom:8px}.head .row{margin-top:12px}
+.w{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.w h2{font:700 21px/1.3 var(--en)}.w .acts{display:flex;gap:6px;align-items:flex-start;grid-row:1/3;grid-column:2}
+.w .acts>*{min-height:44px;padding:0 12px;font-size:14px;display:flex;align-items:center;border:1px solid #A9B4C3;border-radius:6px;color:inherit;text-decoration:none}
+.w .body{grid-column:1/-1;margin-top:6px}
+.cover{background:#FFF6C9;color:#6B5700;border:0;width:100%;text-align:left}
+.month{margin-bottom:14px}.month h1{font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.grid span{color:var(--soft);font-size:13px}
+.d{min-height:52px;padding:2px 0;border:2px solid transparent;border-radius:5px;background:none;line-height:1.25;font-size:14px;color:#6D7A8E}
+.d small{display:block;font-size:11px}
+.d.done{background:var(--mark);color:var(--ink)}.d.missed{background:var(--redbg);color:var(--red)}.d.today{background:var(--desk);color:var(--ink);font-weight:700}
+.d.sel{border-color:var(--ink)}
+.sync{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}
+.sync summary{cursor:pointer;min-height:44px;font-weight:700}.sync ol{padding-left:20px;margin:8px 0}.sync input{margin:8px 0}
+input{width:100%;height:52px;border:2px solid var(--ink);border-radius:6px;padding:0 14px;background:#fff;font-size:17px}
+.bar{height:8px;background:var(--desk);margin:12px 0 24px;border-radius:2px}.bar i{display:block;height:100%;background:#F5D535;border-radius:2px}
+.q{font:700 36px/1.2 var(--en)}.qk{font-size:23px;font-weight:700;margin-bottom:10px}
+.hint{font-size:20px;color:var(--soft);margin-bottom:12px}
+.opts{display:grid;gap:8px;margin:18px 0}.opts button{text-align:left;min-height:54px;padding:10px 14px}
+.opts .ok,input.ok{background:var(--mark)}.opts .no,input.no{background:var(--redbg);color:var(--red);border-color:var(--red)}
+.fb{margin-top:16px}.fb button{margin-top:14px;width:100%}
+.modes{display:grid;gap:8px;margin-top:20px}.modes button{min-height:56px}.modes p{margin-bottom:12px}
+.miss{padding:10px 0;border-bottom:1px solid var(--line)}
+@media(min-width:900px){
+ body{background:var(--desk);padding:16px;display:grid;grid-template-columns:330px 1fr;gap:20px;height:100vh}
+ #tabs{display:none}#cal.view{display:block;padding:8px 0;overflow:auto}
+ #main{background:var(--paper);border-radius:10px;overflow:auto}
+ #main .view{padding:26px 34px}body[data-tab=cal] #words{display:block}
+ .d.today{background:var(--paper)}.sync{border-color:#BCC6D3}
+ .w{grid-template-columns:200px 1fr auto;grid-template-rows:auto 1fr}.w .acts{grid-column:3}.w .body{grid-column:2;grid-row:1/3;margin:0}
+ #exam{max-width:760px}.fb button{width:auto}.cover{width:auto}
+}
