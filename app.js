@@ -28,7 +28,7 @@ let all = C.cleanAll(load("word30-v2")) || C.cleanAll(load("word30")) || C.empty
 let level = localStorage.getItem("word30-level"), study = null;
 const token = () => localStorage.getItem("word30-token");
 const save = () => store("word30-v2", all);
-let day = today, month = day.slice(0, 7), hidden = false, open = new Set(), syncMsg = "", exam = null;
+let part = 0, day = today, month = day.slice(0, 7), hidden = false, open = new Set(), syncMsg = "", exam = null;
 const nice = d => { const t = new Date(d + "T12:00"); return `${t.getMonth() + 1}월 ${t.getDate()}일 ${"일월화수목금토"[t.getDay()]}요일`; };
 
 // ---------- 발음 ----------
@@ -63,7 +63,7 @@ function openLevel(k, picked) {
   level = k; localStorage.setItem("word30-level", k);
   study = new C.Study(words[k], all.levels[k], C.perDay(k));
   day = today < study.state.start ? study.state.start : today;
-  month = day.slice(0, 7); open.clear();
+  month = day.slice(0, 7); part = 0; open.clear();
   document.body.classList.remove("pick");
   save(); drawWords(); drawCal(); drawExam();
 }
@@ -87,20 +87,27 @@ function drawLevels() {
 const levelName = () => (level === "gahee" ? C.LEVELS.gahee[0] : level === "mix" ? C.LEVELS.mix[0] : `${level} ${C.LEVELS[level][0]}`);
 function drawWords() {
   if (!study || document.body.classList.contains("pick")) return drawLevels();
-  const res = study.result(day), list = study.wordsFor(day);
+  const parts = study.parts(day);
+  part = Math.min(part, parts - 1);
+  const res = study.result(day, part), list = study.wordsFor(day, part), more = level === "gahee" && day === today ? study.nextSize(day) : 0;
   save();
   const kind = study.isReview(day) ? `복습 ${list.length}개, 많이 틀린 단어부터` : `새 단어 ${list.length}개`;
   $("words").replaceChildren(
     h("div", { class: "head" }, h("h1", {}, nice(day)),
       h("p", { class: "soft" }, `${levelName()}, ${C.dayNumber(study.state.start, day)}일차 ${kind}`),
-      h("p", { class: "soft" }, res ? `최고 ${res.best}/${study.size(day)}점, ${res.tries}번 응시` : "아직 시험을 보지 않았습니다"),
+      h("p", { class: "soft" }, res ? `최고 ${res.best}/${study.size(day, part)}점, ${res.tries}번 응시` : "아직 시험을 보지 않았습니다"),
       h("div", { class: "row" },
-        btn("시험 보기", () => { if (!exam || exam.done || exam.day !== day) { settle(); exam = null; } drawExam(); go("exam"); }, "main"),
+        btn("시험 보기", () => { if (!exam || exam.done || exam.day !== day || (exam.part || 0) !== part) { settle(); exam = null; } drawExam(); go("exam"); }, "main"),
         btn(hidden ? "뜻 보이기" : "뜻 가리기", () => { hidden = !hidden; open.clear(); drawWords(); }),
         btn("수준 바꾸기", () => { drawLevels(); go("words"); }),
-        day !== today && btn("오늘로 가기", () => pick(today)))),
+        day !== today && btn("오늘로 가기", () => pick(today))),
+      parts > 1 && h("div", { class: "row parts" }, Array.from({ length: parts }, (_, p) => { const r = study.result(day, p); return h("button", { type: "button", "aria-pressed": String(p === part), onclick: () => pick(day, p) }, `${p + 1}번째 ${study.size(day, p)}개${r ? ` ✓${r.best}` : ""}`); })),
+      (more > 0 || canUndo()) && h("div", { class: "row" }, more > 0 && btn(`${more}개 더 하기`, () => { study.setExtra(day, parts); pick(day, parts); sync(); }),
+        canUndo() && btn("더 하기 취소", () => { if (exam && !exam.done && exam.day === day && exam.part === parts - 1) { exam = null; keepExam(); } study.setExtra(day, parts - 2); pick(day, parts - 2); sync(); }))),
     ...list.map(wordRow));
 }
+// 오늘 당겨 온 마지막 묶음은 시험을 보기 전까지 취소할 수 있다
+const canUndo = () => level === "gahee" && day === today && study.parts(day) > 1 && !study.result(day, study.parts(day) - 1);
 function wordRow(w) {
   const cover = hidden && !open.has(w.word);
   const row = h("div", { class: "w" }, h("h2", {}, w.word), w.ipa && h("span", { class: "soft en" }, `[${w.ipa}]`),
@@ -111,7 +118,7 @@ function wordRow(w) {
       w.example && h("p", { class: "en" }, w.example), !cover && w.translation && h("p", { class: "soft" }, w.translation)));
   return row;
 }
-function pick(d) { day = d; month = d.slice(0, 7); open.clear(); drawWords(); drawCal(); go("words"); }
+function pick(d, p = 0) { day = d; part = p; month = d.slice(0, 7); open.clear(); drawWords(); drawCal(); if (!exam || exam.done) { exam = null; drawExam(); } go("words"); }
 
 // ---------- 달력 ----------
 function moveMonth(n) {
@@ -126,7 +133,7 @@ function drawCal() {
   let done = 0, total = 0;
   for (let n = 1; n <= new Date(y, m, 0).getDate(); n++) {
     const d = `${month}-${String(n).padStart(2, "0")}`, st = study.status(d, today);
-    const note = { done: () => `✓${study.result(d).best}`, missed: () => "미응시", today: () => "오늘", none: () => "" }[st]();
+    const note = { done: () => `✓${study.total(d)}`, missed: () => "미응시", today: () => "오늘", none: () => "" }[st]();
     done += st === "done"; total += st !== "none";
     cells.push(h("button", { type: "button", class: `d ${st}${d === day ? " sel" : ""}`, disabled: st === "none", "aria-label": `${n}일 ${note}`, onclick: () => pick(d) }, String(n), h("small", {}, note)));
   }
@@ -174,7 +181,7 @@ function sync() {
 // ---------- 시험 (중간에 앱이 닫혀도 이어서 풀 수 있게 저장) ----------
 function keepExam() {
   if (!exam || exam.done) localStorage.removeItem("word30-exam");
-  else store("word30-exam", { level: exam.level, mode: exam.mode, day: exam.day, practice: exam.practice, i: exam.i, qs: exam.qs.map(w => w.word), wrong: exam.wrong.map(w => w.word) });
+  else store("word30-exam", { level: exam.level, mode: exam.mode, day: exam.day, part: exam.part, practice: exam.practice, i: exam.i, qs: exam.qs.map(w => w.word), wrong: exam.wrong.map(w => w.word) });
 }
 function restoreExam() {
   const x = load("word30-exam");
@@ -184,14 +191,14 @@ function restoreExam() {
   if ([...qs, ...wrong].every(Boolean) && x.i < qs.length) exam = { ...x, level, qs, wrong };
 }
 function start(mode, subset) {
-  exam = { level, mode, day, practice: !!subset, i: 0, wrong: [], qs: C.shuffle(subset || study.wordsFor(day)) };
+  exam = { level, mode, day, part, practice: !!subset, i: 0, wrong: [], qs: C.shuffle(subset || study.wordsFor(day, part)) };
   keepExam(); drawExam(); go("exam");
 }
 function drawExam() {
   if (!study) return;
   const box = $("exam");
   if (!exam) return box.replaceChildren(h("h1", {}, "시험 방식을 고르세요"),
-    h("p", { class: "soft" }, `${levelName()}, ${nice(day)} 단어 ${study.size(day)}문제. 끝까지 풀면 달력에 체크됩니다.`),
+    h("p", { class: "soft" }, `${levelName()}, ${nice(day)}${study.parts(day) > 1 ? ` ${part + 1}번째` : ""} 단어 ${study.size(day, part)}문제. 끝까지 풀면 달력에 체크됩니다.`),
     h("div", { class: "modes" }, ...(level === "gahee" ? [btn("뜻 쓰기", () => start("mean"), "main"), h("p", { class: "soft" }, "영어를 보고 뜻을 직접 씁니다. 뜻이 여러 개면 하나만 써도 되고, 뜻이 통하면 정답입니다")]
       : [btn("뜻 고르기", () => start("choice"), "main"), h("p", { class: "soft" }, "영어를 보고 네 개 중에서 맞는 뜻을 고릅니다")]),
       btn("영어 쓰기", () => start("write"), "main"), h("p", { class: "soft" }, "뜻을 보고 영어 단어를 직접 씁니다. 첫 글자를 알려 줍니다")));
@@ -266,7 +273,7 @@ function settle() { if (exam?.pending) finish(); }
 function finish() {
   const x = exam;
   x.pending = false;
-  if (!x.practice) { study.record(x.day, x.wrong); save(); drawWords(); month = x.day.slice(0, 7); drawCal(); sync(); }
+  if (!x.practice) { study.record(x.day, x.wrong, Date.now(), x.part || 0); save(); drawWords(); month = x.day.slice(0, 7); drawCal(); sync(); }
   localStorage.removeItem("word30-exam");
 }
 function advance() {
@@ -278,9 +285,9 @@ function advance() {
 function drawResult() {
   const x = exam, n = x.qs.length, bad = x.wrong;
   $("exam").replaceChildren(h("h1", {}, `${n}문제 중 ${n - bad.length}개 맞았습니다`),
-    h("p", { class: "soft" }, x.practice ? "연습은 점수에 기록되지 않습니다." : `${nice(x.day)} 시험 완료로 체크했습니다. 최고 ${study.result(x.day).best}/${study.size(x.day)}점`),
-    h("div", { class: "row", style: "margin:16px 0" }, bad.length > 0 && btn("틀린 단어만 다시", () => { day = x.day; start(x.mode, bad); }, "main"),
-      btn("시험 다시 보기", () => { exam = null; drawExam(); }), btn("단어 목록", () => pick(x.day))),
+    h("p", { class: "soft" }, x.practice ? "연습은 점수에 기록되지 않습니다." : `${nice(x.day)} 시험 완료로 체크했습니다. 최고 ${study.result(x.day, x.part || 0).best}/${study.size(x.day, x.part || 0)}점`),
+    h("div", { class: "row", style: "margin:16px 0" }, bad.length > 0 && btn("틀린 단어만 다시", () => { day = x.day; part = x.part || 0; start(x.mode, bad); }, "main"),
+      btn("시험 다시 보기", () => { exam = null; drawExam(); }), btn("단어 목록", () => pick(x.day, x.part || 0))),
     ...bad.map(w => h("div", { class: "miss" }, h("strong", { class: "en" }, w.word), h("p", {}, w.meaning))));
 }
 addEventListener("keydown", e => {
@@ -297,7 +304,7 @@ function refresh() {
   else if (now !== today) {
     const follow = day === today;
     today = now;
-    if (follow && now >= study.state.start) { day = now; month = now.slice(0, 7); open.clear(); drawWords(); if (!exam) drawExam(); }
+    if (follow && now >= study.state.start) { day = now; part = 0; month = now.slice(0, 7); open.clear(); drawWords(); if (!exam) drawExam(); }
     drawCal();
   }
 }

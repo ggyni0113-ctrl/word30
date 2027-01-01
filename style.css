@@ -44,6 +44,7 @@ input{width:100%;height:52px;border:2px solid var(--ink);border-radius:6px;paddi
 .levels{display:grid;gap:10px;margin:20px 0}
 .levels button{display:grid;grid-template-columns:64px 1fr;gap:0 12px;text-align:left;padding:14px 16px;align-items:center}
 .levels b{font:700 30px/1 var(--en);grid-row:1/4}.levels strong{font-size:17px}.levels .now{border:2px solid var(--ink)}
+.parts button[aria-pressed=true]{background:var(--mark);border-color:var(--ink);font-weight:700}
 .own{border-top:1px solid var(--line);padding-top:20px}.own button{width:100%;min-height:60px;font-size:18px;margin-bottom:8px}
 .two{margin-top:12px}.two .main{flex:1}.fb .row{align-items:stretch}.fb .row button{flex:1 1 160px}
 .levels .mix{font-size:17px;line-height:1.2}

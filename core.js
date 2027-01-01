@@ -45,7 +45,10 @@ export function cleanState(s) {
   const assigned = {};
   for (const [d, a] of Object.entries(s.assigned || {}))
     if (isDay(d) && a && Number.isFinite(a.ts) && Array.isArray(a.words)) assigned[d] = a;
-  return { start: s.start, events, assigned };
+  const out = { start: s.start, events, assigned };
+  const extra = Object.entries(s.extra || {}).filter(([d, x]) => isDay(d) && x && Number.isInteger(x.n) && x.n >= 0 && Number.isFinite(x.ts));
+  if (extra.length) out.extra = Object.fromEntries(extra);
+  return out;
 }
 
 export function mergeStates(a, b) {
@@ -57,7 +60,11 @@ export function mergeStates(a, b) {
   // 아직 시험을 안 본 기기의 시작일은 의미가 없으므로 시험 기록이 있는 쪽을 우선한다
   const starts = [a, b].filter(s => s.events.length).map(s => s.start);
   const start = starts.length ? starts.sort()[0] : [a.start, b.start].sort()[1];
+  const extra = { ...a.extra };
+  for (const [d, v] of Object.entries(b.extra || {}))
+    if (!extra[d] || v.ts > extra[d].ts || (v.ts === extra[d].ts && v.n > extra[d].n)) extra[d] = v; // 나중에 누른 쪽을 쓴다
   return {
+    ...(Object.keys(extra).length && { extra: Object.fromEntries(Object.entries(extra).sort(([x], [y]) => (x < y ? -1 : 1))) }),
     start,
     events: [...events.values()].sort((x, y) => x.ts - y.ts || (x.id < y.id ? -1 : 1)),
     assigned: Object.fromEntries(Object.entries(assigned).sort(([x], [y]) => (x < y ? -1 : 1))),
@@ -110,23 +117,37 @@ export class Study {
     this.byName = new Map(words.map(w => [w.word, w]));
     this.state = state;
   }
-  isReview(day) { return dayNumber(this.state.start, day) > Math.ceil(this.words.length / this.per); }
-  size(day) { return this.isReview(day) ? this.per : this.words.slice((dayNumber(this.state.start, day) - 1) * this.per).slice(0, this.per).length; }
+  // 하루치를 더 당겨서 한 횟수. 시험까지 본 묶음은 취소 기록이 있어도 센다
+  extra(day) {
+    return Math.max(this.state.extra?.[day]?.n || 0, ...this.state.events.filter(e => e.day === day).map(e => e.part || 0));
+  }
+  before(day) { // 이 날 전까지 배운 묶음 수
+    const days = new Set([...Object.keys(this.state.extra || {}), ...this.state.events.filter(e => e.part).map(e => e.day)]);
+    let n = dayNumber(this.state.start, day) - 1;
+    for (const d of days) if (d >= this.state.start && d < day) n += this.extra(d);
+    return n;
+  }
+  isReview(day) { return this.before(day) >= Math.ceil(this.words.length / this.per); }
+  parts(day) { return this.isReview(day) ? 1 : 1 + this.extra(day); }
+  fresh(day, part) { const i = (this.before(day) + part) * this.per; return this.words.slice(i, i + this.per); }
+  size(day, part = 0) { return this.isReview(day) ? this.per : this.fresh(day, part).length; }
+  nextSize(day) { return this.isReview(day) ? 0 : this.fresh(day, this.parts(day)).length; } // 더 당길 수 있는 단어 수
+  setExtra(day, n, ts = Date.now()) { (this.state.extra ||= {})[day] = { n, ts }; }
   wrongCounts() {
     const c = {};
     for (const e of this.state.events) {
       const missed = new Set(e.wrong);
-      for (const w of this.wordsFor(e.day)) {
+      for (const w of this.wordsFor(e.day, e.part || 0)) {
         if (missed.has(w.word)) c[w.word] = (c[w.word] || 0) + 1;
         else if (c[w.word]) c[w.word]--;
       }
     }
     return c;
   }
-  wordsFor(day) {
+  wordsFor(day, part = 0) {
     const n = dayNumber(this.state.start, day);
     if (n < 1) return [];
-    if (!this.isReview(day)) return this.words.slice((n - 1) * this.per, n * this.per);
+    if (!this.isReview(day)) return this.fresh(day, part);
     const saved = (this.state.assigned[day]?.words || []).map(w => this.byName.get(w)).filter(Boolean);
     if (saved.length === this.per) return saved;
     const c = this.state.events.some(e => e.day === day) ? {} : this.wrongCounts();
@@ -134,18 +155,22 @@ export class Study {
     this.state.assigned[day] = { ts: Date.now(), words: pick.map(w => w.word) };
     return pick;
   }
-  result(day) {
-    const ev = this.state.events.filter(e => e.day === day);
-    return ev.length ? { best: Math.max(...ev.map(e => this.size(day) - e.wrong.length)), tries: ev.length } : null;
+  result(day, part = 0) {
+    const ev = this.state.events.filter(e => e.day === day && (e.part || 0) === part);
+    return ev.length ? { best: Math.max(...ev.map(e => this.size(day, part) - e.wrong.length)), tries: ev.length } : null;
+  }
+  total(day) { // 그날 본 묶음들의 최고 점수 합
+    const r = Array.from({ length: this.parts(day) }, (_, p) => this.result(day, p)).filter(Boolean);
+    return r.length ? r.reduce((n, x) => n + x.best, 0) : null;
   }
   status(day, today) {
     if (day < this.state.start || day > today) return "none";
-    if (this.result(day)) return "done";
+    if (this.total(day) !== null) return "done";
     return day === today ? "today" : "missed";
   }
-  record(day, wrong, ts = Date.now()) {
+  record(day, wrong, ts = Date.now(), part = 0) {
     const id = `${ts.toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
-    this.state.events.push({ id, day, wrong: wrong.map(w => w.word), ts });
+    this.state.events.push({ id, day, wrong: wrong.map(w => w.word), ts, ...(part && { part }) });
   }
 }
 
