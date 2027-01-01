@@ -1,5 +1,10 @@
 // 영단어30 핵심 로직 (화면과 무관). 기록은 '시험 1회 = 이벤트 1개'로 쌓아 두 기기의 기록을 합쳐도 잃지 않는다.
 export const PER_DAY = 30;
+export const perDay = level => (level === "gahee" ? 50 : PER_DAY);
+export const parsePairs = text => text.replace(/^\uFEFF/, "").split(/\r?\n/).filter(l => l.includes("|") && !l.startsWith("#")).map(l => {
+  const [word, meaning] = l.split("|");
+  return { word, meaning };
+});
 
 export function parseWords(text) {
   return text.replace(/^\uFEFF/, "").split(/\r?\n/).filter(l => l.trim() && !l.startsWith("#")).map(l => {
@@ -14,6 +19,7 @@ export const LEVELS = {
   B2: ["중상급", "내 의견과 이유를 자세히 말하는 대화"],
   C1: ["고급", "업무와 토론에서 쓰는 정확한 표현"],
   C2: ["최상급", "원어민처럼 미묘한 차이까지 살린 표현"],
+  gahee: ["가희님 전용", "받은 엑셀 단어를 A부터 Z까지 순서대로"],
   mix: ["B1~C1 섞기", "수준을 나누기 전에 하던 단어"], // 예전 기록이 있을 때만 보인다
 };
 export function parseLevels(text) {
@@ -98,12 +104,14 @@ export function shuffle(list, rnd = Math.random) {
 }
 
 export class Study {
-  constructor(words, state) {
+  constructor(words, state, per = PER_DAY) {
+    this.per = per;
     this.words = words;
     this.byName = new Map(words.map(w => [w.word, w]));
     this.state = state;
   }
-  isReview(day) { return dayNumber(this.state.start, day) * PER_DAY > this.words.length; }
+  isReview(day) { return dayNumber(this.state.start, day) > Math.ceil(this.words.length / this.per); }
+  size(day) { return this.isReview(day) ? this.per : this.words.slice((dayNumber(this.state.start, day) - 1) * this.per).slice(0, this.per).length; }
   wrongCounts() {
     const c = {};
     for (const e of this.state.events) {
@@ -118,17 +126,17 @@ export class Study {
   wordsFor(day) {
     const n = dayNumber(this.state.start, day);
     if (n < 1) return [];
-    if (!this.isReview(day)) return this.words.slice((n - 1) * PER_DAY, n * PER_DAY);
+    if (!this.isReview(day)) return this.words.slice((n - 1) * this.per, n * this.per);
     const saved = (this.state.assigned[day]?.words || []).map(w => this.byName.get(w)).filter(Boolean);
-    if (saved.length === PER_DAY) return saved;
+    if (saved.length === this.per) return saved;
     const c = this.state.events.some(e => e.day === day) ? {} : this.wrongCounts();
-    const pick = shuffle(this.words, seeded(day)).sort((a, b) => (c[b.word] || 0) - (c[a.word] || 0)).slice(0, PER_DAY);
+    const pick = shuffle(this.words, seeded(day)).sort((a, b) => (c[b.word] || 0) - (c[a.word] || 0)).slice(0, this.per);
     this.state.assigned[day] = { ts: Date.now(), words: pick.map(w => w.word) };
     return pick;
   }
   result(day) {
     const ev = this.state.events.filter(e => e.day === day);
-    return ev.length ? { best: Math.max(...ev.map(e => PER_DAY - e.wrong.length)), tries: ev.length } : null;
+    return ev.length ? { best: Math.max(...ev.map(e => this.size(day) - e.wrong.length)), tries: ev.length } : null;
   }
   status(day, today) {
     if (day < this.state.start || day > today) return "none";
@@ -155,7 +163,7 @@ export function makeChoices(word, words, rnd = Math.random) {
   }
   return shuffle([word, ...picks], rnd);
 }
-const norm = s => s.toLowerCase().replace(/[-\u2010-\u2015]/g, " ").trim().split(/\s+/).join(" ");
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[-\u2010-\u2015]/g, " ").trim().split(/\s+/).join(" ");
 export const spellingOk = (answer, word) => norm(answer) === norm(word.word);
 export const hint = word => word.word.split(" ").map((p, i) =>
   [...p].map((c, j) => (c === "-" ? "-" : i === 0 && j === 0 ? c : "_")).join(" ")).join("\u2003");
